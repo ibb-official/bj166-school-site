@@ -1,6 +1,6 @@
-// 首页顶部「卷首」置顶区。
-// 撤回方式：把 enabled 改为 false（或运行 npm run feature:off），提交并推送后整块消失；
-// 图片与文本保留在本文件和 public/images/home-feature/ 中，随时可以重新开启。
+// 「卷首」展板的内容。展示时间、优先级与总开关在 src/data/home-boards.ts。
+// 撤回方式：把 home-boards.ts 里该展板的 enabled 改为 false（或运行 npm run feature:off），
+// 提交并推送后整块消失；图片与文本保留在本文件和 public/images/home-feature/ 中，随时可以重新开启。
 export type HomeFeaturePart = {
   lines: string[];
   refrain: string[];
@@ -8,13 +8,11 @@ export type HomeFeaturePart = {
 };
 
 export const homeFeature: {
-  enabled: boolean;
   kicker: string;
   title: string;
   image: { src: string; alt: string; width: number; height: number };
   parts: HomeFeaturePart[];
 } = {
-  enabled: true,
   kicker: '卷首',
   title: '伟大的校园要建三百年',
   image: {

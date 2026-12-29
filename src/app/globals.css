@@ -1630,3 +1630,125 @@ a.history-ref:hover { border-color: var(--school-blue); color: var(--school-blue
   .hf-line { font-size: 14px; }
   .home-feature__kicker { letter-spacing: 6px; }
 }
+
+/* ---------- 19. 首页展板切换条 ----------
+   只在有生效展板时出现（时间窗与开关见 src/data/home-boards.ts）。
+   配色取中性深蓝灰，放在红色卷首之上、白色标准首页之上都不突兀。 */
+.board-switch {
+  background: #2b3540;
+  border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+.board-switch__inner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 44px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+.board-switch__hint {
+  flex: 0 0 auto;
+  margin-right: 4px;
+  font-family: "SimHei", "黑体", "Microsoft YaHei", sans-serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #9fb0bf;
+}
+.board-switch__tab {
+  flex: 0 0 auto;
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: 999px;
+  background: transparent;
+  color: #dbe4ec;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1;
+  padding: 8px 16px;
+  min-height: 32px;
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+.board-switch__tab:hover {
+  border-color: rgba(255, 255, 255, .6);
+  color: #fff;
+}
+.board-switch__tab.is-on {
+  background: #f3cf8a;
+  border-color: #f3cf8a;
+  color: #2b1c05;
+  font-weight: 700;
+}
+.board-switch__tab:focus-visible {
+  outline: 2px solid #f3cf8a;
+  outline-offset: 2px;
+}
+/* 展板区预留最小高度，减少挂载时的页面跳动 */
+.board-panel { min-height: 420px; }
+
+@media (max-width: 1240px) {
+  .board-switch__inner { padding-left: 12px; padding-right: 12px; }
+}
+@media (max-width: 640px) {
+  .board-switch__inner { gap: 6px; min-height: 40px; }
+  .board-switch__tab { font-size: 13px; padding: 7px 13px; }
+  .board-panel { min-height: 320px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .board-switch__tab { transition: none; }
+}
+
+/* ---------- 20. 展板主题图标 ---------- */
+/* 切换条里的图标 */
+.board-switch__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.board-switch__icon { flex: 0 0 auto; display: block; }
+
+/* 收起展板后的返回入口：固定在视口右下角，随页面滚动始终可见 */
+.board-dock {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 2px solid #f3cf8a;
+  border-radius: 50%;
+  background: #8a1215;
+  box-shadow: 0 6px 18px rgba(15, 0, 2, .38), 0 0 0 1px rgba(255, 226, 178, .18);
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+.board-dock:hover {
+  background: #a01a1c;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 0, 2, .46), 0 0 0 1px rgba(255, 226, 178, .24);
+}
+.board-dock:focus-visible {
+  outline: 3px solid #155b96;
+  outline-offset: 3px;
+}
+.board-dock svg { display: block; }
+
+@media (max-width: 640px) {
+  .board-dock {
+    right: 14px;
+    bottom: 14px;
+    width: 48px;
+    height: 48px;
+  }
+  /* 避开刘海屏底部横条 */
+  .board-dock { bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .board-dock { transition: none; }
+  .board-dock:hover { transform: none; }
+}

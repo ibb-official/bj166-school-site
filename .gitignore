@@ -40,3 +40,6 @@ next-env.d.ts
 /_tmpimg/
 /*.html
 /bjsearch.html
+
+# 网段清单的原始数据缓存（约 130MB，不入库）
+/.cache/

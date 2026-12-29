@@ -27,6 +27,26 @@
 
 ---
 
+## 2026-12-29 首页节庆展板机制
+
+- 把首页顶部的「卷首」改成**按时间自动展示的展板**：每年 12-29、30、31 三天全天展示，1 月 1 日 00:00 自动切回标准首页，无需改代码、无需重新部署。
+- **优先级**：多个展板时间冲突时展示 `priority` 最大的；同级取开始日较晚的，再按 id 兜底，结果确定。
+- **切换条**：有生效展板时，展板上方出现「展板 / 卷首 / 标准首页」切换条，可随时在全部生效展板与标准首页之间切换；支持键盘左右箭头、URL 参数 `?board=<id>` 分享、sessionStorage 记忆本次会话的选择。
+- 新增 `src/data/home-boards.ts`（展板清单 + 纯函数时间判定）、`src/components/HomeBoards.tsx`（客户端判定与切换）；样式在 `src/app/globals.css` 第 19 节。
+- 判定一律按 `Asia/Shanghai` 墙上时间，不受访问者本地时区影响；客户端时钟与服务器相差超过 24 小时时回退标准首页。
+- 服务端始终输出**标准首页**（预渲染 HTML 与搜索引擎快照都不含展板内容），展板只在浏览器端替换上去。
+- **运维**：`npm run boards:status` 看当前哪些展板在窗内、默认展示谁；`npm run boards:off [id]` / `boards:on [id]` 开关某个展板（旧命令 `feature:off` / `feature:on` / `feature:status` 保持可用）；本地验收可用 `?boardTime=2026-12-30T23:59` 覆盖当前时间（仅开发环境生效）。
+
+## 2026-12-29 展板主题图标与北京网段默认收起
+
+- **主题图标**：每个展板可配一个图标（`home-boards.ts` 的 `icon` 字段，图形在 `src/components/BoardIcon.tsx`，内联 SVG）。本次卷首用灯笼。
+- **返回入口**：从展板切回标准首页后，视口右下角固定显示该展板的主题图标，点一下回到展板；展开展板时图标消失。
+- **北京网段默认收起**：新增 `/api/board-net`（动态、不缓存），服务端判断访问者 IP 是否属于北京；北京访客默认收起展板，其余网段默认展开。判断优先级：URL 参数 `?board=` > 本次会话的显式选择 > 网段默认。
+- **网段清单**：`src/data/beijing-networks.json`（约 700KB，**只在服务端加载，不进前端包**），由 `scripts/build-beijing-networks.mjs` 生成，数据源为 DB-IP City Lite（CC BY 4.0）与 MaxMind GeoLite2 City（经 sapics/ip-location-db 镜像）**取并集**，满足「可多不可少」。原始数据缓存于 `.cache/networks/`（已 gitignore）。
+- **防伪造**：生产链路只有 Caddy 一跳，容器端口不对公网开放，故取 `X-Forwarded-For` 的**末项**而非首项，客户端伪造请求头无法绕过。
+- **兜底**：接口失败或返回异常时按「非北京」处理（展开展板），宁可多展示也不误藏；本地时钟与服务器相差超过 24 小时时回退标准首页。
+- 补网段：编辑 `scripts/build-beijing-networks.mjs` 的 `EXTRA` 数组后重跑 `node scripts/build-beijing-networks.mjs`。
+
 ## 2026-12-29 首页卷首置顶区
 
 - 首页导航下方、公告条上方新增通栏「卷首」置顶区：左侧为配图 `public/images/home-feature/kanpo.jpg`，右侧为《伟大的校园要建三百年》全文，分两段排布并突出副歌。未改动顶部导航、公告条及原有首页板块。

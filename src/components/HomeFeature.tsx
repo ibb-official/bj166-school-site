@@ -1,8 +1,7 @@
 import { homeFeature } from '@/data/home-feature';
 
+/** 「卷首」展板的渲染体。是否展示由 src/data/home-boards.ts 的时间窗与开关决定。 */
 export default function HomeFeature() {
-  if (!homeFeature.enabled) return null;
-
   const { kicker, title, image, parts } = homeFeature;
 
   return (

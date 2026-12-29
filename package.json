@@ -7,9 +7,13 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "feature:on": "node scripts/home-feature.mjs on",
-    "feature:off": "node scripts/home-feature.mjs off",
-    "feature:status": "node scripts/home-feature.mjs status"
+    "boards:status": "node scripts/boards.mjs status",
+    "boards:list": "node scripts/boards.mjs list",
+    "boards:on": "node scripts/boards.mjs on",
+    "boards:off": "node scripts/boards.mjs off",
+    "feature:on": "node scripts/boards.mjs on",
+    "feature:off": "node scripts/boards.mjs off",
+    "feature:status": "node scripts/boards.mjs status"
   },
   "dependencies": {
     "next": "15.5.28",

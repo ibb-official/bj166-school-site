@@ -14,7 +14,7 @@ export const homeFeature: {
   image: { src: string; alt: string; width: number; height: number };
   parts: HomeFeaturePart[];
 } = {
-  enabled: true,
+  enabled: false,
   kicker: '卷首',
   title: '伟大的校园要建三百年',
   image: {

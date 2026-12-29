@@ -1,0 +1,2498 @@
+{
+ "meta": {
+  "checkedAt": "2026-12-29",
+  "unit": "万元",
+  "budgetYears": [
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "finalYears": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "schoolCount": 6,
+  "documentCount": 60
+ },
+ "schools": [
+  {
+   "id": "166",
+   "name": "北京市第一六六中学",
+   "shortName": "166中学",
+   "unitKind": "区教委所属预算单位",
+   "budgets": [
+    {
+     "year": 2022,
+     "sourceId": "B2022",
+     "income": "10127.77",
+     "total": "10627.77",
+     "basic": "10456.96",
+     "project": "170.82",
+     "fiscalExpend": "10001.89",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 10
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392851633848.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html"
+    },
+    {
+     "year": 2023,
+     "sourceId": "B2023",
+     "income": "10925.23",
+     "total": "11334.14",
+     "basic": "10994.73",
+     "project": "339.40",
+     "fiscalExpend": "10735.28",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 10
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387361238825.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html"
+    },
+    {
+     "year": 2024,
+     "sourceId": "B2024",
+     "income": "11261.26",
+     "total": "11637.62",
+     "basic": "11198.06",
+     "project": "439.57",
+     "fiscalExpend": "11115.34",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 10
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345179096.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html"
+    },
+    {
+     "year": 2025,
+     "sourceId": "B2025",
+     "income": "11308.05",
+     "total": "11991.97",
+     "basic": "11582.45",
+     "project": "409.52",
+     "fiscalExpend": "11216.93",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 10
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502521306.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html"
+    },
+    {
+     "year": 2026,
+     "sourceId": "B2026",
+     "income": "11431.54",
+     "total": "12041.54",
+     "basic": "12005.33",
+     "project": "36.21",
+     "fiscalExpend": "11268.42",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396248504.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html"
+    }
+   ],
+   "finals": [
+    {
+     "year": 2021,
+     "sourceId": "D2021",
+     "income": "11628.21",
+     "expend": "12261.37",
+     "basic": "10902.75",
+     "project": "1358.62",
+     "fiscalExpend": "12018.22",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020241219733109292527.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html"
+    },
+    {
+     "year": 2022,
+     "sourceId": "D2022",
+     "income": "12641.67",
+     "expend": "12755.69",
+     "basic": "12055.73",
+     "project": "699.96",
+     "fiscalExpend": "12561.13",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194504270.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html"
+    },
+    {
+     "year": 2023,
+     "sourceId": "D2023",
+     "income": "12252.20",
+     "expend": "12352.28",
+     "basic": "11200.43",
+     "project": "1151.86",
+     "fiscalExpend": "12099.57",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893243763.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html"
+    },
+    {
+     "year": 2024,
+     "sourceId": "D2024",
+     "income": "13316.751695",
+     "expend": "13442.497038",
+     "basic": "11776.990062",
+     "project": "1665.506976",
+     "fiscalExpend": "12532.081154",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914169011.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html"
+    },
+    {
+     "year": 2025,
+     "sourceId": "D2025",
+     "income": "13284.234251",
+     "expend": "13362.636782",
+     "basic": "11842.143420",
+     "project": "1520.493362",
+     "fiscalExpend": "13053.825623",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 8
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546808816987.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html"
+    }
+   ],
+   "documents": [
+    {
+     "id": "D2021",
+     "schoolId": "166",
+     "year": 2021,
+     "kind": "final",
+     "title": "北京市第一六六中学2021年度决算信息",
+     "publishedAt": "2022-08-01",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020241219733109292527.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "pageCount": 30
+    },
+    {
+     "id": "B2022",
+     "schoolId": "166",
+     "year": 2022,
+     "kind": "budget",
+     "title": "北京市第一六六中学2022年单位预算公开信息",
+     "publishedAt": "2022-01-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392851633848.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "pageCount": 24
+    },
+    {
+     "id": "D2022",
+     "schoolId": "166",
+     "year": 2022,
+     "kind": "final",
+     "title": "2022年度北京市第一六六中学决算信息",
+     "publishedAt": "2023-07-17",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194504270.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2023",
+     "schoolId": "166",
+     "year": 2023,
+     "kind": "budget",
+     "title": "北京市第一六六中学2023年单位预算公开信息",
+     "publishedAt": "2023-02-14",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387361238825.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "pageCount": 23
+    },
+    {
+     "id": "D2023",
+     "schoolId": "166",
+     "year": 2023,
+     "kind": "final",
+     "title": "2023年度北京市第一六六中学决算信息",
+     "publishedAt": "2024-08-02",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893243763.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "pageCount": 28
+    },
+    {
+     "id": "B2024",
+     "schoolId": "166",
+     "year": 2024,
+     "kind": "budget",
+     "title": "北京市第一六六中学2024年单位预算公开信息",
+     "publishedAt": "2024-02-19",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345179096.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "pageCount": 28
+    },
+    {
+     "id": "D2024",
+     "schoolId": "166",
+     "year": 2024,
+     "kind": "final",
+     "title": "2024年度北京市第一六六中学决算信息",
+     "publishedAt": "2025-07-28",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914169011.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2025",
+     "schoolId": "166",
+     "year": 2025,
+     "kind": "budget",
+     "title": "北京市第一六六中学2025年预算公开信息",
+     "publishedAt": "2025-02-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502521306.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "pageCount": 27
+    },
+    {
+     "id": "D2025",
+     "schoolId": "166",
+     "year": 2025,
+     "kind": "final",
+     "title": "2025年度北京市第一六六中学决算信息",
+     "publishedAt": "2026-07-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546808816987.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "pageCount": 26
+    },
+    {
+     "id": "B2026",
+     "schoolId": "166",
+     "year": 2026,
+     "kind": "budget",
+     "title": "北京市第一六六中学2026年预算公开信息",
+     "publishedAt": "2026-02-12",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396248504.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "pageCount": 19
+    }
+   ]
+  },
+  {
+   "id": "erzhong",
+   "name": "北京市第二中学",
+   "shortName": "第二中学",
+   "unitKind": "区教委所属预算单位",
+   "budgets": [
+    {
+     "year": 2022,
+     "sourceId": "B2022",
+     "income": "11,985.40",
+     "basic": "12,189.58",
+     "project": "245.82",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392846631332.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "total": "12,435.40",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "B2023",
+     "income": "12,886.55",
+     "basic": "13,161.73",
+     "project": "124.82",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387334822984.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "total": "13,286.55",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "B2024",
+     "income": "13,357.45",
+     "basic": "13,204.93",
+     "project": "552.52",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535342375940.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "total": "13,757.45",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "B2025",
+     "income": "13,594.95",
+     "basic": "14,190.63",
+     "project": "382.84",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494085841.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "total": "14,573.47",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2026,
+     "sourceId": "B2026",
+     "income": "13,632.35",
+     "basic": "14,197.38",
+     "project": "34.97",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383290502.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "total": "14,232.35",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    }
+   ],
+   "finals": [
+    {
+     "year": 2021,
+     "sourceId": "D2021",
+     "income": "14,144.64",
+     "basic": "11,702.74",
+     "project": "686.69",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427686673.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "expend": "14,426.39",
+     "fiscalExpend": "12,207.09",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2022,
+     "sourceId": "D2022",
+     "income": "15,605.00",
+     "basic": "12,477.74",
+     "project": "1,064.15",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192894947.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "expend": "15,532.58",
+     "fiscalExpend": "13,291.79",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "D2023",
+     "income": "15,120.24",
+     "basic": "12,534.56",
+     "project": "832.32",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385896325076.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "expend": "15,346.88",
+     "fiscalExpend": "12,953.88",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "D2024",
+     "income": "14993.693724",
+     "basic": "12778.272565",
+     "project": "780.682476",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910453719.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "expend": "15633.955041",
+     "fiscalExpend": "12731.036543",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "D2025",
+     "income": "14,917.125009",
+     "basic": "15,001.470530",
+     "project": "379.696193",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805018099.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "expend": "15,381.166723",
+     "fiscalExpend": "12,809.441997",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 8
+     }
+    }
+   ],
+   "documents": [
+    {
+     "id": "D2021",
+     "schoolId": "erzhong",
+     "year": 2021,
+     "kind": "final",
+     "title": "北京市第二中学2021年度决算信息",
+     "publishedAt": "2022-08-01",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427686673.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "pageCount": 30
+    },
+    {
+     "id": "B2022",
+     "schoolId": "erzhong",
+     "year": 2022,
+     "kind": "budget",
+     "title": "北京市第二中学2022年单位预算公开信息",
+     "publishedAt": "2022-01-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392846631332.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "pageCount": 24
+    },
+    {
+     "id": "D2022",
+     "schoolId": "erzhong",
+     "year": 2022,
+     "kind": "final",
+     "title": "2022年度北京市第二中学决算信息",
+     "publishedAt": "2023-07-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192894947.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "pageCount": 30
+    },
+    {
+     "id": "B2023",
+     "schoolId": "erzhong",
+     "year": 2023,
+     "kind": "budget",
+     "title": "北京市第二中学2023年单位预算公开信息",
+     "publishedAt": "2023-02-14",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387334822984.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "pageCount": 23
+    },
+    {
+     "id": "D2023",
+     "schoolId": "erzhong",
+     "year": 2023,
+     "kind": "final",
+     "title": "2023年度北京市第二中学决算信息",
+     "publishedAt": "2024-08-02",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385896325076.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "pageCount": 27
+    },
+    {
+     "id": "B2024",
+     "schoolId": "erzhong",
+     "year": 2024,
+     "kind": "budget",
+     "title": "北京市第二中学2024年单位预算公开信息",
+     "publishedAt": "2024-02-19",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535342375940.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "pageCount": 22
+    },
+    {
+     "id": "D2024",
+     "schoolId": "erzhong",
+     "year": 2024,
+     "kind": "final",
+     "title": "2024年度北京市第二中学决算信息",
+     "publishedAt": "2025-07-23",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910453719.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "pageCount": 27
+    },
+    {
+     "id": "B2025",
+     "schoolId": "erzhong",
+     "year": 2025,
+     "kind": "budget",
+     "title": "北京市第二中学2025年预算公开信息(1)",
+     "publishedAt": "2025-02-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494085841.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "pageCount": 24
+    },
+    {
+     "id": "D2025",
+     "schoolId": "erzhong",
+     "year": 2025,
+     "kind": "final",
+     "title": "2025年度北京市第二中学决算信息",
+     "publishedAt": "2026-07-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805018099.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "pageCount": 26
+    },
+    {
+     "id": "B2026",
+     "schoolId": "erzhong",
+     "year": 2026,
+     "kind": "budget",
+     "title": "北京市第二中学2026年预算公开信息",
+     "publishedAt": "2026-02-12",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383290502.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "pageCount": 19
+    }
+   ]
+  },
+  {
+   "id": "jingshan",
+   "name": "北京景山学校",
+   "shortName": "景山学校",
+   "unitKind": "区教委所属预算单位",
+   "budgets": [
+    {
+     "year": 2022,
+     "sourceId": "B2022",
+     "income": "14,801.47",
+     "basic": "14,613.19",
+     "project": "233.28",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392844137534.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "total": "14,846.47",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "B2023",
+     "income": "16,819.44",
+     "basic": "16,099.60",
+     "project": "719.84",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387370180029.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "total": "16,819.44",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "B2024",
+     "income": "17,861.81",
+     "basic": "17,267.75",
+     "project": "594.06",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535340868577.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "total": "17,861.81",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 5,
+      "total": 5,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "B2025",
+     "income": "18,068.97",
+     "basic": "17,856.36",
+     "project": "645.58",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503913692.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "total": "18,501.94",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 5,
+      "total": 5,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2026,
+     "sourceId": "B2026",
+     "income": "18,759.47",
+     "basic": "19,211.10",
+     "project": "60.22",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531398263793.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "total": "19,271.32",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 5,
+      "total": 5,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    }
+   ],
+   "finals": [
+    {
+     "year": 2021,
+     "sourceId": "D2021",
+     "income": "16,888.70",
+     "basic": "16,230.28",
+     "project": "1,311.76",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432517374.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "expend": "17,542.04",
+     "fiscalExpend": "17,407.80",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2022,
+     "sourceId": "D2022",
+     "income": "19,280.15",
+     "basic": "18,044.42",
+     "project": "1,320.51",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192036319.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "expend": "19,364.93",
+     "fiscalExpend": "19,271.17",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "D2023",
+     "income": "19,132.12",
+     "basic": "17,509.39",
+     "project": "1,744.66",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385898068069.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "expend": "19,254.04",
+     "fiscalExpend": "19,082.24",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "D2024",
+     "income": "20245.679443",
+     "basic": "19120.852157",
+     "project": "1128.576508",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571915289460.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "expend": "20249.428665",
+     "fiscalExpend": "19921.500415",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "D2025",
+     "income": "21,970.233859",
+     "basic": "19,750.521591",
+     "project": "2,199.955434",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546810285041.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "expend": "21,950.477025",
+     "fiscalExpend": "20,711.662324",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 8
+     }
+    }
+   ],
+   "documents": [
+    {
+     "id": "D2021",
+     "schoolId": "jingshan",
+     "year": 2021,
+     "kind": "final",
+     "title": "北京景山学校2021年度决算信息",
+     "publishedAt": "2022-08-01",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432517374.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2022",
+     "schoolId": "jingshan",
+     "year": 2022,
+     "kind": "budget",
+     "title": "北京景山学校2022年单位预算公开信息",
+     "publishedAt": "2022-01-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392844137534.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "pageCount": 23
+    },
+    {
+     "id": "D2022",
+     "schoolId": "jingshan",
+     "year": 2022,
+     "kind": "final",
+     "title": "2022年度北京景山学校决算信息",
+     "publishedAt": "2023-07-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192036319.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2023",
+     "schoolId": "jingshan",
+     "year": 2023,
+     "kind": "budget",
+     "title": "北京景山学校2023年单位预算公开信息",
+     "publishedAt": "2023-02-14",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387370180029.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "pageCount": 24
+    },
+    {
+     "id": "D2023",
+     "schoolId": "jingshan",
+     "year": 2023,
+     "kind": "final",
+     "title": "2023年度北京景山学校决算信息",
+     "publishedAt": "2024-08-02",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385898068069.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2024",
+     "schoolId": "jingshan",
+     "year": 2024,
+     "kind": "budget",
+     "title": "北京景山学校2024年单位预算公开信息",
+     "publishedAt": "2024-02-19",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535340868577.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "pageCount": 27
+    },
+    {
+     "id": "D2024",
+     "schoolId": "jingshan",
+     "year": 2024,
+     "kind": "final",
+     "title": "2024年度北京景山学校决算信息",
+     "publishedAt": "2025-07-23",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571915289460.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "pageCount": 30
+    },
+    {
+     "id": "B2025",
+     "schoolId": "jingshan",
+     "year": 2025,
+     "kind": "budget",
+     "title": "北京景山学校2025年预算公开信息",
+     "publishedAt": "2025-02-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503913692.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "pageCount": 27
+    },
+    {
+     "id": "D2025",
+     "schoolId": "jingshan",
+     "year": 2025,
+     "kind": "final",
+     "title": "2025年度北京景山学校决算信息",
+     "publishedAt": "2026-07-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546810285041.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "pageCount": 26
+    },
+    {
+     "id": "B2026",
+     "schoolId": "jingshan",
+     "year": 2026,
+     "kind": "budget",
+     "title": "北京景山学校2026年预算公开信息",
+     "publishedAt": "2026-02-12",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531398263793.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "pageCount": 21
+    }
+   ]
+  },
+  {
+   "id": "dongzhimen",
+   "name": "北京市东直门中学",
+   "shortName": "东直门中学",
+   "unitKind": "区教委所属预算单位",
+   "budgets": [
+    {
+     "year": 2022,
+     "sourceId": "B2022",
+     "income": "10,989.13",
+     "basic": "11,082.04",
+     "project": "207.09",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392877881986.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "total": "11,289.13",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "B2023",
+     "income": "12,160.69",
+     "basic": "12,098.28",
+     "project": "385.38",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387366233248.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "total": "12,483.66",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "B2024",
+     "income": "12,924.01",
+     "basic": "12,670.60",
+     "project": "453.41",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535361047318.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "total": "13,124.01",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "B2025",
+     "income": "13,622.24",
+     "basic": "13,878.94",
+     "project": "449.19",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503396978.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "total": "14,328.12",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2026,
+     "sourceId": "B2026",
+     "income": "14,056.71",
+     "basic": "14,512.03",
+     "project": "44.68",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531397601347.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "total": "14,556.71",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    }
+   ],
+   "finals": [
+    {
+     "year": 2021,
+     "sourceId": "D2021",
+     "income": "13,695.64",
+     "basic": "12,080.52",
+     "project": "1,990.04",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432013113.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "expend": "14,070.56",
+     "fiscalExpend": "13,896.97",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2022,
+     "sourceId": "D2022",
+     "income": "14,910.81",
+     "basic": "13,252.39",
+     "project": "1,893.37",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376203312314.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "expend": "15,145.77",
+     "fiscalExpend": "14,937.84",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "D2023",
+     "income": "14,142.05",
+     "basic": "12,921.61",
+     "project": "1,256.20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385872259476.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "expend": "14,177.81",
+     "fiscalExpend": "13,998.25",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "D2024",
+     "income": "16839.291346",
+     "basic": "13897.352077",
+     "project": "2985.664278",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914904312.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "expend": "16883.016355",
+     "fiscalExpend": "16692.096948",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "D2025",
+     "income": "14,967.936600",
+     "basic": "14,358.648582",
+     "project": "638.007837",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809861153.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "expend": "14,996.656419",
+     "fiscalExpend": "14,814.017172",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 8
+     }
+    }
+   ],
+   "documents": [
+    {
+     "id": "D2021",
+     "schoolId": "dongzhimen",
+     "year": 2021,
+     "kind": "final",
+     "title": "北京市东直门中学2021年度决算信息",
+     "publishedAt": "2022-08-01",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432013113.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2022",
+     "schoolId": "dongzhimen",
+     "year": 2022,
+     "kind": "budget",
+     "title": "北京市东直门中学2022年单位预算公开信息",
+     "publishedAt": "2022-01-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392877881986.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "pageCount": 32
+    },
+    {
+     "id": "D2022",
+     "schoolId": "dongzhimen",
+     "year": 2022,
+     "kind": "final",
+     "title": "2022年度北京市东直门中学决算信息",
+     "publishedAt": "2023-07-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376203312314.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2023",
+     "schoolId": "dongzhimen",
+     "year": 2023,
+     "kind": "budget",
+     "title": "北京市东直门中学2023年单位预算公开信息",
+     "publishedAt": "2023-02-14",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387366233248.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "pageCount": 23
+    },
+    {
+     "id": "D2023",
+     "schoolId": "dongzhimen",
+     "year": 2023,
+     "kind": "final",
+     "title": "2023年度北京市东直门中学决算信息",
+     "publishedAt": "2024-08-02",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385872259476.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2024",
+     "schoolId": "dongzhimen",
+     "year": 2024,
+     "kind": "budget",
+     "title": "北京市东直门中学2024年单位预算公开信息",
+     "publishedAt": "2024-02-19",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535361047318.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "pageCount": 26
+    },
+    {
+     "id": "D2024",
+     "schoolId": "dongzhimen",
+     "year": 2024,
+     "kind": "final",
+     "title": "2024年度北京市东直门中学决算信息",
+     "publishedAt": "2025-07-23",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914904312.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "pageCount": 28
+    },
+    {
+     "id": "B2025",
+     "schoolId": "dongzhimen",
+     "year": 2025,
+     "kind": "budget",
+     "title": "北京市东直门中学2025年预算公开信息",
+     "publishedAt": "2025-02-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503396978.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "pageCount": 27
+    },
+    {
+     "id": "D2025",
+     "schoolId": "dongzhimen",
+     "year": 2025,
+     "kind": "final",
+     "title": "2025年度北京市东直门中学决算信息",
+     "publishedAt": "2026-07-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809861153.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "pageCount": 26
+    },
+    {
+     "id": "B2026",
+     "schoolId": "dongzhimen",
+     "year": 2026,
+     "kind": "budget",
+     "title": "北京市东直门中学2026年预算公开信息",
+     "publishedAt": "2026-02-12",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531397601347.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "pageCount": 20
+    }
+   ]
+  },
+  {
+   "id": "y171",
+   "name": "北京市第一七一中学",
+   "shortName": "第一七一中学",
+   "unitKind": "区教委所属预算单位",
+   "budgets": [
+    {
+     "year": 2022,
+     "sourceId": "B2022",
+     "income": "17,773.63",
+     "basic": "17,950.71",
+     "project": "240.92",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392852631581.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "total": "18,191.63",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "B2023",
+     "income": "19,693.07",
+     "basic": "19,487.83",
+     "project": "605.24",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387362827737.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "total": "20,093.07",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "B2024",
+     "income": "20,364.71",
+     "basic": "19,746.38",
+     "project": "818.33",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345477268.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "total": "20,564.71",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 5,
+      "total": 5,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "B2025",
+     "income": "19,879.63",
+     "basic": "19,450.20",
+     "project": "554.23",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502883168.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "total": "20,004.43",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 5,
+      "total": 5,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2026,
+     "sourceId": "B2026",
+     "income": "20,346.86",
+     "basic": "20,407.17",
+     "project": "65.63",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396787048.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "total": "20,472.80",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 5,
+      "total": 5,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    }
+   ],
+   "finals": [
+    {
+     "year": 2021,
+     "sourceId": "D2021",
+     "income": "22,187.88",
+     "basic": "19,919.15",
+     "project": "2,913.59",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406431515563.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "expend": "22,832.74",
+     "fiscalExpend": "22,422.60",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2022,
+     "sourceId": "D2022",
+     "income": "22,914.03",
+     "basic": "21,972.28",
+     "project": "1,392.69",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194861955.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "expend": "23,364.97",
+     "fiscalExpend": "23,201.03",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "D2023",
+     "income": "22,721.80",
+     "basic": "21,116.81",
+     "project": "1,642.37",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385892501984.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "expend": "22,759.17",
+     "fiscalExpend": "22,534.89",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "D2024",
+     "income": "22991.780675",
+     "basic": "21648.912420",
+     "project": "1505.843269",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914404686.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "expend": "23154.755689",
+     "fiscalExpend": "22825.619797",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "D2025",
+     "income": "23,543.572342",
+     "basic": "21,178.231535",
+     "project": "2,350.309766",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809360713.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "expend": "23,528.541301",
+     "fiscalExpend": "23,382.950786",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 8
+     }
+    }
+   ],
+   "documents": [
+    {
+     "id": "D2021",
+     "schoolId": "y171",
+     "year": 2021,
+     "kind": "final",
+     "title": "北京市第一七一中学2021年度决算信息",
+     "publishedAt": "2022-08-01",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406431515563.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "pageCount": 30
+    },
+    {
+     "id": "B2022",
+     "schoolId": "y171",
+     "year": 2022,
+     "kind": "budget",
+     "title": "北京市第一七一中学2022年单位预算公开信息",
+     "publishedAt": "2022-01-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392852631581.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "pageCount": 27
+    },
+    {
+     "id": "D2022",
+     "schoolId": "y171",
+     "year": 2022,
+     "kind": "final",
+     "title": "2022年度北京市第一七一中学决算信息",
+     "publishedAt": "2023-07-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194861955.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2023",
+     "schoolId": "y171",
+     "year": 2023,
+     "kind": "budget",
+     "title": "北京市第一七一中学2023年单位预算公开信息",
+     "publishedAt": "2023-02-14",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387362827737.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "pageCount": 25
+    },
+    {
+     "id": "D2023",
+     "schoolId": "y171",
+     "year": 2023,
+     "kind": "final",
+     "title": "2023年度北京市第一七一中学决算信息",
+     "publishedAt": "2024-08-02",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385892501984.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "pageCount": 29
+    },
+    {
+     "id": "B2024",
+     "schoolId": "y171",
+     "year": 2024,
+     "kind": "budget",
+     "title": "北京市第一七一中学2024年单位预算公开信息",
+     "publishedAt": "2024-02-19",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345477268.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "pageCount": 28
+    },
+    {
+     "id": "D2024",
+     "schoolId": "y171",
+     "year": 2024,
+     "kind": "final",
+     "title": "2024年度北京市第一七一中学决算信息",
+     "publishedAt": "2025-07-23",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914404686.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "pageCount": 28
+    },
+    {
+     "id": "B2025",
+     "schoolId": "y171",
+     "year": 2025,
+     "kind": "budget",
+     "title": "北京市第一七一中学2025年预算公开信息",
+     "publishedAt": "2025-02-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502883168.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "pageCount": 27
+    },
+    {
+     "id": "D2025",
+     "schoolId": "y171",
+     "year": 2025,
+     "kind": "final",
+     "title": "2025年度北京市第一七一中学决算信息",
+     "publishedAt": "2026-07-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809360713.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "pageCount": 26
+    },
+    {
+     "id": "B2026",
+     "schoolId": "y171",
+     "year": 2026,
+     "kind": "budget",
+     "title": "北京市第一七一中学2026年预算公开信息",
+     "publishedAt": "2026-02-12",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396787048.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "pageCount": 21
+    }
+   ]
+  },
+  {
+   "id": "wuzhong",
+   "name": "北京市第五中学",
+   "shortName": "第五中学",
+   "unitKind": "区教委所属预算单位",
+   "budgets": [
+    {
+     "year": 2022,
+     "sourceId": "B2022",
+     "income": "7,504.96",
+     "basic": "7,469.73",
+     "project": "145.23",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392850382009.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "total": "7,614.96",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "B2023",
+     "income": "8,249.99",
+     "basic": "8,295.16",
+     "project": "107.62",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387339272342.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "total": "8,402.77",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "B2024",
+     "income": "8,791.41",
+     "basic": "8,580.91",
+     "project": "321.48",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535344415020.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "total": "8,902.39",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 5,
+      "total": 5,
+      "basic": 7,
+      "project": 7,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "B2025",
+     "income": "8,797.69",
+     "basic": "8,629.58",
+     "project": "315.61",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494554542.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "total": "8,945.19",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    },
+    {
+     "year": 2026,
+     "sourceId": "B2026",
+     "income": "9,068.91",
+     "basic": "9,086.71",
+     "project": "27.20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383927215.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "total": "9,113.91",
+     "fiscalExpend": "",
+     "refs": {
+      "income": 4,
+      "total": 4,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 0
+     }
+    }
+   ],
+   "finals": [
+    {
+     "year": 2021,
+     "sourceId": "D2021",
+     "income": "10,454.26",
+     "basic": "9,257.63",
+     "project": "1,903.65",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427813539.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "expend": "11,161.28",
+     "fiscalExpend": "10,997.55",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2022,
+     "sourceId": "D2022",
+     "income": "10,672.25",
+     "basic": "9,486.27",
+     "project": "1,602.19",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194278204.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "expend": "11,088.46",
+     "fiscalExpend": "10,879.29",
+     "refs": {
+      "income": 8,
+      "expend": 9,
+      "basic": 9,
+      "project": 9,
+      "fiscalExpend": 11
+     }
+    },
+    {
+     "year": 2023,
+     "sourceId": "D2023",
+     "income": "10,430.18",
+     "basic": "9473.41",
+     "project": "1011.03",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893934197.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "expend": "10484.44",
+     "fiscalExpend": "10283.77",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2024,
+     "sourceId": "D2024",
+     "income": "10885.142786",
+     "basic": "9506.027821",
+     "project": "1078.627867",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910840465.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "expend": "10584.655688",
+     "fiscalExpend": "10363.973823",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 9
+     }
+    },
+    {
+     "year": 2025,
+     "sourceId": "D2025",
+     "income": "10,656.664026",
+     "basic": "9,756.950183",
+     "project": "1,261.371404",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805534737.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "expend": "11,018.321587",
+     "fiscalExpend": "10,467.756934",
+     "refs": {
+      "income": 5,
+      "expend": 6,
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 8
+     }
+    }
+   ],
+   "documents": [
+    {
+     "id": "D2021",
+     "schoolId": "wuzhong",
+     "year": 2021,
+     "kind": "final",
+     "title": "北京市第五中学2021年度决算信息",
+     "publishedAt": "2022-08-01",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427813539.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+     "pageCount": 30
+    },
+    {
+     "id": "B2022",
+     "schoolId": "wuzhong",
+     "year": 2022,
+     "kind": "budget",
+     "title": "北京市第五中学2022年单位预算公开信息",
+     "publishedAt": "2022-01-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392850382009.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+     "pageCount": 22
+    },
+    {
+     "id": "D2022",
+     "schoolId": "wuzhong",
+     "year": 2022,
+     "kind": "final",
+     "title": "2022年度北京市第五中学决算信息",
+     "publishedAt": "2023-07-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194278204.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+     "pageCount": 33
+    },
+    {
+     "id": "B2023",
+     "schoolId": "wuzhong",
+     "year": 2023,
+     "kind": "budget",
+     "title": "北京市第五中学2023年单位预算公开信息",
+     "publishedAt": "2023-02-14",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387339272342.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+     "pageCount": 23
+    },
+    {
+     "id": "D2023",
+     "schoolId": "wuzhong",
+     "year": 2023,
+     "kind": "final",
+     "title": "2023年度北京市第五中学决算信息",
+     "publishedAt": "2024-08-02",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893934197.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+     "pageCount": 28
+    },
+    {
+     "id": "B2024",
+     "schoolId": "wuzhong",
+     "year": 2024,
+     "kind": "budget",
+     "title": "北京市第五中学2024年单位预算公开信息",
+     "publishedAt": "2024-02-19",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535344415020.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+     "pageCount": 24
+    },
+    {
+     "id": "D2024",
+     "schoolId": "wuzhong",
+     "year": 2024,
+     "kind": "final",
+     "title": "2024年度北京市第五中学决算信息",
+     "publishedAt": "2025-07-23",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910840465.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+     "pageCount": 27
+    },
+    {
+     "id": "B2025",
+     "schoolId": "wuzhong",
+     "year": 2025,
+     "kind": "budget",
+     "title": "北京市第五中学2025年预算公开信息",
+     "publishedAt": "2025-02-18",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494554542.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+     "pageCount": 23
+    },
+    {
+     "id": "D2025",
+     "schoolId": "wuzhong",
+     "year": 2025,
+     "kind": "final",
+     "title": "2025年度北京市第五中学决算信息",
+     "publishedAt": "2026-07-20",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805534737.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+     "pageCount": 25
+    },
+    {
+     "id": "B2026",
+     "schoolId": "wuzhong",
+     "year": 2026,
+     "kind": "budget",
+     "title": "北京市第五中学2026年预算公开信息",
+     "publishedAt": "2026-02-12",
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383927215.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+     "pageCount": 20
+    }
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "id": "D2021",
+   "schoolId": "166",
+   "year": 2021,
+   "kind": "final",
+   "title": "北京市第一六六中学2021年度决算信息",
+   "publishedAt": "2022-08-01",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020241219733109292527.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+   "pageCount": 30
+  },
+  {
+   "id": "D2021",
+   "schoolId": "dongzhimen",
+   "year": 2021,
+   "kind": "final",
+   "title": "北京市东直门中学2021年度决算信息",
+   "publishedAt": "2022-08-01",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432013113.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+   "pageCount": 29
+  },
+  {
+   "id": "D2021",
+   "schoolId": "erzhong",
+   "year": 2021,
+   "kind": "final",
+   "title": "北京市第二中学2021年度决算信息",
+   "publishedAt": "2022-08-01",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427686673.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+   "pageCount": 30
+  },
+  {
+   "id": "D2021",
+   "schoolId": "jingshan",
+   "year": 2021,
+   "kind": "final",
+   "title": "北京景山学校2021年度决算信息",
+   "publishedAt": "2022-08-01",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432517374.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+   "pageCount": 29
+  },
+  {
+   "id": "D2021",
+   "schoolId": "wuzhong",
+   "year": 2021,
+   "kind": "final",
+   "title": "北京市第五中学2021年度决算信息",
+   "publishedAt": "2022-08-01",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427813539.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+   "pageCount": 30
+  },
+  {
+   "id": "D2021",
+   "schoolId": "y171",
+   "year": 2021,
+   "kind": "final",
+   "title": "北京市第一七一中学2021年度决算信息",
+   "publishedAt": "2022-08-01",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406431515563.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
+   "pageCount": 30
+  },
+  {
+   "id": "B2022",
+   "schoolId": "166",
+   "year": 2022,
+   "kind": "budget",
+   "title": "北京市第一六六中学2022年单位预算公开信息",
+   "publishedAt": "2022-01-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392851633848.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+   "pageCount": 24
+  },
+  {
+   "id": "B2022",
+   "schoolId": "dongzhimen",
+   "year": 2022,
+   "kind": "budget",
+   "title": "北京市东直门中学2022年单位预算公开信息",
+   "publishedAt": "2022-01-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392877881986.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+   "pageCount": 32
+  },
+  {
+   "id": "B2022",
+   "schoolId": "erzhong",
+   "year": 2022,
+   "kind": "budget",
+   "title": "北京市第二中学2022年单位预算公开信息",
+   "publishedAt": "2022-01-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392846631332.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+   "pageCount": 24
+  },
+  {
+   "id": "B2022",
+   "schoolId": "jingshan",
+   "year": 2022,
+   "kind": "budget",
+   "title": "北京景山学校2022年单位预算公开信息",
+   "publishedAt": "2022-01-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392844137534.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+   "pageCount": 23
+  },
+  {
+   "id": "B2022",
+   "schoolId": "wuzhong",
+   "year": 2022,
+   "kind": "budget",
+   "title": "北京市第五中学2022年单位预算公开信息",
+   "publishedAt": "2022-01-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392850382009.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+   "pageCount": 22
+  },
+  {
+   "id": "B2022",
+   "schoolId": "y171",
+   "year": 2022,
+   "kind": "budget",
+   "title": "北京市第一七一中学2022年单位预算公开信息",
+   "publishedAt": "2022-01-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392852631581.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
+   "pageCount": 27
+  },
+  {
+   "id": "D2022",
+   "schoolId": "166",
+   "year": 2022,
+   "kind": "final",
+   "title": "2022年度北京市第一六六中学决算信息",
+   "publishedAt": "2023-07-17",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194504270.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+   "pageCount": 29
+  },
+  {
+   "id": "D2022",
+   "schoolId": "dongzhimen",
+   "year": 2022,
+   "kind": "final",
+   "title": "2022年度北京市东直门中学决算信息",
+   "publishedAt": "2023-07-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376203312314.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+   "pageCount": 29
+  },
+  {
+   "id": "D2022",
+   "schoolId": "erzhong",
+   "year": 2022,
+   "kind": "final",
+   "title": "2022年度北京市第二中学决算信息",
+   "publishedAt": "2023-07-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192894947.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+   "pageCount": 30
+  },
+  {
+   "id": "D2022",
+   "schoolId": "jingshan",
+   "year": 2022,
+   "kind": "final",
+   "title": "2022年度北京景山学校决算信息",
+   "publishedAt": "2023-07-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192036319.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+   "pageCount": 29
+  },
+  {
+   "id": "D2022",
+   "schoolId": "wuzhong",
+   "year": 2022,
+   "kind": "final",
+   "title": "2022年度北京市第五中学决算信息",
+   "publishedAt": "2023-07-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194278204.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+   "pageCount": 33
+  },
+  {
+   "id": "D2022",
+   "schoolId": "y171",
+   "year": 2022,
+   "kind": "final",
+   "title": "2022年度北京市第一七一中学决算信息",
+   "publishedAt": "2023-07-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194861955.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
+   "pageCount": 29
+  },
+  {
+   "id": "B2023",
+   "schoolId": "166",
+   "year": 2023,
+   "kind": "budget",
+   "title": "北京市第一六六中学2023年单位预算公开信息",
+   "publishedAt": "2023-02-14",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387361238825.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+   "pageCount": 23
+  },
+  {
+   "id": "B2023",
+   "schoolId": "dongzhimen",
+   "year": 2023,
+   "kind": "budget",
+   "title": "北京市东直门中学2023年单位预算公开信息",
+   "publishedAt": "2023-02-14",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387366233248.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+   "pageCount": 23
+  },
+  {
+   "id": "B2023",
+   "schoolId": "erzhong",
+   "year": 2023,
+   "kind": "budget",
+   "title": "北京市第二中学2023年单位预算公开信息",
+   "publishedAt": "2023-02-14",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387334822984.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+   "pageCount": 23
+  },
+  {
+   "id": "B2023",
+   "schoolId": "jingshan",
+   "year": 2023,
+   "kind": "budget",
+   "title": "北京景山学校2023年单位预算公开信息",
+   "publishedAt": "2023-02-14",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387370180029.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+   "pageCount": 24
+  },
+  {
+   "id": "B2023",
+   "schoolId": "wuzhong",
+   "year": 2023,
+   "kind": "budget",
+   "title": "北京市第五中学2023年单位预算公开信息",
+   "publishedAt": "2023-02-14",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387339272342.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+   "pageCount": 23
+  },
+  {
+   "id": "B2023",
+   "schoolId": "y171",
+   "year": 2023,
+   "kind": "budget",
+   "title": "北京市第一七一中学2023年单位预算公开信息",
+   "publishedAt": "2023-02-14",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387362827737.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
+   "pageCount": 25
+  },
+  {
+   "id": "D2023",
+   "schoolId": "166",
+   "year": 2023,
+   "kind": "final",
+   "title": "2023年度北京市第一六六中学决算信息",
+   "publishedAt": "2024-08-02",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893243763.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+   "pageCount": 28
+  },
+  {
+   "id": "D2023",
+   "schoolId": "dongzhimen",
+   "year": 2023,
+   "kind": "final",
+   "title": "2023年度北京市东直门中学决算信息",
+   "publishedAt": "2024-08-02",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385872259476.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+   "pageCount": 29
+  },
+  {
+   "id": "D2023",
+   "schoolId": "erzhong",
+   "year": 2023,
+   "kind": "final",
+   "title": "2023年度北京市第二中学决算信息",
+   "publishedAt": "2024-08-02",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385896325076.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+   "pageCount": 27
+  },
+  {
+   "id": "D2023",
+   "schoolId": "jingshan",
+   "year": 2023,
+   "kind": "final",
+   "title": "2023年度北京景山学校决算信息",
+   "publishedAt": "2024-08-02",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385898068069.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+   "pageCount": 29
+  },
+  {
+   "id": "D2023",
+   "schoolId": "wuzhong",
+   "year": 2023,
+   "kind": "final",
+   "title": "2023年度北京市第五中学决算信息",
+   "publishedAt": "2024-08-02",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893934197.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+   "pageCount": 28
+  },
+  {
+   "id": "D2023",
+   "schoolId": "y171",
+   "year": 2023,
+   "kind": "final",
+   "title": "2023年度北京市第一七一中学决算信息",
+   "publishedAt": "2024-08-02",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385892501984.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
+   "pageCount": 29
+  },
+  {
+   "id": "B2024",
+   "schoolId": "166",
+   "year": 2024,
+   "kind": "budget",
+   "title": "北京市第一六六中学2024年单位预算公开信息",
+   "publishedAt": "2024-02-19",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345179096.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+   "pageCount": 28
+  },
+  {
+   "id": "B2024",
+   "schoolId": "dongzhimen",
+   "year": 2024,
+   "kind": "budget",
+   "title": "北京市东直门中学2024年单位预算公开信息",
+   "publishedAt": "2024-02-19",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535361047318.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+   "pageCount": 26
+  },
+  {
+   "id": "B2024",
+   "schoolId": "erzhong",
+   "year": 2024,
+   "kind": "budget",
+   "title": "北京市第二中学2024年单位预算公开信息",
+   "publishedAt": "2024-02-19",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535342375940.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+   "pageCount": 22
+  },
+  {
+   "id": "B2024",
+   "schoolId": "jingshan",
+   "year": 2024,
+   "kind": "budget",
+   "title": "北京景山学校2024年单位预算公开信息",
+   "publishedAt": "2024-02-19",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535340868577.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+   "pageCount": 27
+  },
+  {
+   "id": "B2024",
+   "schoolId": "wuzhong",
+   "year": 2024,
+   "kind": "budget",
+   "title": "北京市第五中学2024年单位预算公开信息",
+   "publishedAt": "2024-02-19",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535344415020.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+   "pageCount": 24
+  },
+  {
+   "id": "B2024",
+   "schoolId": "y171",
+   "year": 2024,
+   "kind": "budget",
+   "title": "北京市第一七一中学2024年单位预算公开信息",
+   "publishedAt": "2024-02-19",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345477268.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
+   "pageCount": 28
+  },
+  {
+   "id": "D2024",
+   "schoolId": "166",
+   "year": 2024,
+   "kind": "final",
+   "title": "2024年度北京市第一六六中学决算信息",
+   "publishedAt": "2025-07-28",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914169011.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+   "pageCount": 29
+  },
+  {
+   "id": "D2024",
+   "schoolId": "dongzhimen",
+   "year": 2024,
+   "kind": "final",
+   "title": "2024年度北京市东直门中学决算信息",
+   "publishedAt": "2025-07-23",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914904312.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+   "pageCount": 28
+  },
+  {
+   "id": "D2024",
+   "schoolId": "erzhong",
+   "year": 2024,
+   "kind": "final",
+   "title": "2024年度北京市第二中学决算信息",
+   "publishedAt": "2025-07-23",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910453719.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+   "pageCount": 27
+  },
+  {
+   "id": "D2024",
+   "schoolId": "jingshan",
+   "year": 2024,
+   "kind": "final",
+   "title": "2024年度北京景山学校决算信息",
+   "publishedAt": "2025-07-23",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571915289460.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+   "pageCount": 30
+  },
+  {
+   "id": "D2024",
+   "schoolId": "wuzhong",
+   "year": 2024,
+   "kind": "final",
+   "title": "2024年度北京市第五中学决算信息",
+   "publishedAt": "2025-07-23",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910840465.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+   "pageCount": 27
+  },
+  {
+   "id": "D2024",
+   "schoolId": "y171",
+   "year": 2024,
+   "kind": "final",
+   "title": "2024年度北京市第一七一中学决算信息",
+   "publishedAt": "2025-07-23",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914404686.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
+   "pageCount": 28
+  },
+  {
+   "id": "B2025",
+   "schoolId": "166",
+   "year": 2025,
+   "kind": "budget",
+   "title": "北京市第一六六中学2025年预算公开信息",
+   "publishedAt": "2025-02-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502521306.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+   "pageCount": 27
+  },
+  {
+   "id": "B2025",
+   "schoolId": "dongzhimen",
+   "year": 2025,
+   "kind": "budget",
+   "title": "北京市东直门中学2025年预算公开信息",
+   "publishedAt": "2025-02-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503396978.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+   "pageCount": 27
+  },
+  {
+   "id": "B2025",
+   "schoolId": "erzhong",
+   "year": 2025,
+   "kind": "budget",
+   "title": "北京市第二中学2025年预算公开信息(1)",
+   "publishedAt": "2025-02-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494085841.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+   "pageCount": 24
+  },
+  {
+   "id": "B2025",
+   "schoolId": "jingshan",
+   "year": 2025,
+   "kind": "budget",
+   "title": "北京景山学校2025年预算公开信息",
+   "publishedAt": "2025-02-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503913692.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+   "pageCount": 27
+  },
+  {
+   "id": "B2025",
+   "schoolId": "wuzhong",
+   "year": 2025,
+   "kind": "budget",
+   "title": "北京市第五中学2025年预算公开信息",
+   "publishedAt": "2025-02-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494554542.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+   "pageCount": 23
+  },
+  {
+   "id": "B2025",
+   "schoolId": "y171",
+   "year": 2025,
+   "kind": "budget",
+   "title": "北京市第一七一中学2025年预算公开信息",
+   "publishedAt": "2025-02-18",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502883168.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
+   "pageCount": 27
+  },
+  {
+   "id": "D2025",
+   "schoolId": "166",
+   "year": 2025,
+   "kind": "final",
+   "title": "2025年度北京市第一六六中学决算信息",
+   "publishedAt": "2026-07-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546808816987.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+   "pageCount": 26
+  },
+  {
+   "id": "D2025",
+   "schoolId": "dongzhimen",
+   "year": 2025,
+   "kind": "final",
+   "title": "2025年度北京市东直门中学决算信息",
+   "publishedAt": "2026-07-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809861153.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+   "pageCount": 26
+  },
+  {
+   "id": "D2025",
+   "schoolId": "erzhong",
+   "year": 2025,
+   "kind": "final",
+   "title": "2025年度北京市第二中学决算信息",
+   "publishedAt": "2026-07-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805018099.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+   "pageCount": 26
+  },
+  {
+   "id": "D2025",
+   "schoolId": "jingshan",
+   "year": 2025,
+   "kind": "final",
+   "title": "2025年度北京景山学校决算信息",
+   "publishedAt": "2026-07-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546810285041.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+   "pageCount": 26
+  },
+  {
+   "id": "D2025",
+   "schoolId": "wuzhong",
+   "year": 2025,
+   "kind": "final",
+   "title": "2025年度北京市第五中学决算信息",
+   "publishedAt": "2026-07-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805534737.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+   "pageCount": 25
+  },
+  {
+   "id": "D2025",
+   "schoolId": "y171",
+   "year": 2025,
+   "kind": "final",
+   "title": "2025年度北京市第一七一中学决算信息",
+   "publishedAt": "2026-07-20",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809360713.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
+   "pageCount": 26
+  },
+  {
+   "id": "B2026",
+   "schoolId": "166",
+   "year": 2026,
+   "kind": "budget",
+   "title": "北京市第一六六中学2026年预算公开信息",
+   "publishedAt": "2026-02-12",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396248504.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+   "pageCount": 19
+  },
+  {
+   "id": "B2026",
+   "schoolId": "dongzhimen",
+   "year": 2026,
+   "kind": "budget",
+   "title": "北京市东直门中学2026年预算公开信息",
+   "publishedAt": "2026-02-12",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531397601347.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+   "pageCount": 20
+  },
+  {
+   "id": "B2026",
+   "schoolId": "erzhong",
+   "year": 2026,
+   "kind": "budget",
+   "title": "北京市第二中学2026年预算公开信息",
+   "publishedAt": "2026-02-12",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383290502.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+   "pageCount": 19
+  },
+  {
+   "id": "B2026",
+   "schoolId": "jingshan",
+   "year": 2026,
+   "kind": "budget",
+   "title": "北京景山学校2026年预算公开信息",
+   "publishedAt": "2026-02-12",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531398263793.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+   "pageCount": 21
+  },
+  {
+   "id": "B2026",
+   "schoolId": "wuzhong",
+   "year": 2026,
+   "kind": "budget",
+   "title": "北京市第五中学2026年预算公开信息",
+   "publishedAt": "2026-02-12",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383927215.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+   "pageCount": 20
+  },
+  {
+   "id": "B2026",
+   "schoolId": "y171",
+   "year": 2026,
+   "kind": "budget",
+   "title": "北京市第一七一中学2026年预算公开信息",
+   "publishedAt": "2026-02-12",
+   "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396787048.pdf",
+   "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
+   "pageCount": 21
+  }
+ ]
+}

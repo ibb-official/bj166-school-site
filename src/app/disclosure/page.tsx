@@ -26,7 +26,7 @@ export default function DisclosurePage() {
       </ul>
 
       <h3 className="block-t">财政数据</h3>
-      <p>单独整理主校2022—2026年初预算、2021—2025年度决算和政府采购分类，按全口径与财政拨款分开列示，每年均附官方原表；附属小学未合并。<Link className="read-link" href="/finance">查看年度财政数据与原文 &gt;&gt;</Link></p>
+      <p>汇总六所中学2022—2026年初预算、2021—2025年度决算，逐笔标注政府公开 PDF 物理页码；并对主校的政府采购、三公经费、跨年差异另作专项复核。主校各项数据按全口径与财政拨款分开列示，附属小学未合并。<Link className="read-link" href="/finance">查看六校经费公开总览 &gt;&gt;</Link> <Link className="read-link" href="/finance/166">166中学完整复核与原文 &gt;&gt;</Link></p>
 
       <h3 className="block-t">阅读说明</h3>
       <table className="pub">

@@ -3,7 +3,6 @@ import Carousel from '@/components/Carousel';
 import NewsLinks from '@/components/NewsLinks';
 import AccountUpdates from '@/components/AccountUpdates';
 import FinanceOverview from '@/components/FinanceOverview';
-import HomeFeature from '@/components/HomeFeature';
 import { contentCheckedAt, getNews, photoNews, sortedNews } from '@/data/news';
 import { accountUpdates, schoolMap } from '@/data/sources';
 
@@ -14,7 +13,6 @@ export default function HomePage() {
   const featuredPhotos = [...photoNews].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
   return (
     <>
-      <HomeFeature />
       <div className="notice-bar">
         <span className="label">资料更新</span>
         <div className="notice-links"><Link href="/sources">公开资料核对至 {contentCheckedAt}</Link><Link href="/wechat">学校公众号历史推送目录已更新</Link></div>

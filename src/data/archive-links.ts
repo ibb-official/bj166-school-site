@@ -8,19 +8,18 @@ export function normalizeTitle(value: string) {
 
 const normalizedNews = newsList.map((item) => ({
   id: item.id,
-  key: normalizeTitle(`${item.sourceTitle}${item.title}`)
+  sourceKey: normalizeTitle(item.sourceTitle.replace(/（\d{4}-\d{2}-\d{2} 推送）$/, ''))
 }));
 
 /**
  * 公众号标题 -> 本站报道 id（若该推送已核读并整理成报道）。
- * 用去掉标点后的包含关系匹配，避免全角/半角与感叹号差异导致漏配。
+ * 仅当去掉标点后的微信公众号原文标题与 sourceTitle 完全一致才匹配。
+ * 不做前缀或包含匹配：同名系列（如“系列旗前讲话”第1、2、3期）不能互相串链。
  */
 export function findNewsIdByArchiveTitle(title: string): number | undefined {
   const key = normalizeTitle(title);
   if (key.length < 8) return undefined;
-  const hit = normalizedNews.find(
-    (item) => item.key.includes(key) || key.includes(normalizeTitle(key).slice(0, 24)) && item.key.includes(key.slice(0, 24))
-  );
+  const hit = normalizedNews.find((item) => item.sourceKey === key);
   return hit?.id;
 }
 

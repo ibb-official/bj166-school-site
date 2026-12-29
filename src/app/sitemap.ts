@@ -4,7 +4,7 @@ import { newsList } from '@/data/news';
 const BASE = 'https://bj166zx.cn';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const checkedAt = '2026-11-01T00:00:00+08:00';
+  const checkedAt = '2026-12-29T00:00:00+08:00';
   const staticRoutes = [
     { path: '', priority: 1.0, changeFrequency: 'daily' as const },
     { path: '/news', priority: 0.9, changeFrequency: 'daily' as const },

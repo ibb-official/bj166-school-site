@@ -68,7 +68,7 @@ export default async function NewsDetailPage({ params }: Props) {
               {article.sourceOffline ? (
                 <>
                   <span>{article.sourceTitle}</span>
-                  <em>原文分享链接已失效（微信公众号分享链接有时效）。可按“{article.source}”＋上方标题＋推送日期 {article.date} 在微信内检索原文。</em>
+                  <em>原文分享链接未保存或已失效（微信公众号分享链接有时效）。可按“{article.source}”＋上方标题＋推送日期 {article.date} 在微信内检索原文。</em>
                 </>
               ) : (
                 <a href={article.sourceUrl} target="_blank" rel="noreferrer">{article.sourceTitle} ↗</a>

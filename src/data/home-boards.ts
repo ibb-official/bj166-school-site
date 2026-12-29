@@ -37,7 +37,9 @@ export const homeBoards: HomeBoard[] = [
     label: '卷首',
     icon: 'lantern',
     priority: 100,
-    enabled: true,
+    // 已按 4aadde2（撤下首页卷首置顶区）的意图保持关闭。
+    // 重新上线：改为 true（或 npm run boards:on 2026-yearend）后推送。
+    enabled: false,
     start: '12-29',
     end: '01-01',
   },

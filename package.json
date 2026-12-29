@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "feature:on": "node scripts/home-feature.mjs on",
+    "feature:off": "node scripts/home-feature.mjs off",
+    "feature:status": "node scripts/home-feature.mjs status"
   },
   "dependencies": {
     "next": "15.5.28",

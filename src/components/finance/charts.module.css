@@ -1,0 +1,236 @@
+/* 财政图表共用样式：折线、堆叠条、环形、哑铃、数字滚动 */
+
+.figure {
+  margin: 0;
+  padding: 18px 20px 16px;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--ui-radius);
+  background: #fff;
+  box-shadow: var(--ui-shadow);
+  font-family: var(--font-sans);
+  color: #172e4e;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 4px;
+}
+
+.title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #10366f;
+}
+
+.lead {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4a5d75;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.axis {
+  stroke: #d7e3ef;
+  stroke-width: 1;
+}
+
+.grid {
+  stroke: #edf2f8;
+  stroke-width: 1;
+}
+
+.tick {
+  fill: #73859e;
+  font-size: 11px;
+  font-family: var(--font-sans);
+}
+
+.label {
+  fill: #17365c;
+  font-size: 12px;
+  font-family: var(--font-sans);
+}
+
+.value {
+  fill: #10366f;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 折线：进入视口时描线 */
+.line {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: var(--len, 1200);
+  stroke-dashoffset: var(--len, 1200);
+  animation: draw 0.9s var(--ui-ease) forwards;
+}
+
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
+.dot {
+  opacity: 0;
+  animation: fade-in 0.3s var(--ui-ease) 0.7s forwards;
+}
+
+@keyframes fade-in {
+  to { opacity: 1; }
+}
+
+/* 堆叠条：宽度从 0 生长 */
+.track {
+  fill: #f1f5fa;
+}
+
+.seg {
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: grow-x 0.7s var(--ui-ease) forwards;
+}
+
+@keyframes grow-x {
+  to { transform: scaleX(1); }
+}
+
+/* 环形：整体淡入。不能用 dashoffset 动画——那会把切片移到错误位置。 */
+.arc {
+  fill: none;
+  opacity: 0;
+  animation: arc-in 0.6s var(--ui-ease) forwards;
+}
+
+@keyframes arc-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 哑铃图：圆点从预算端滑到决算端 */
+.dumbbellLink {
+  stroke: #c9d8e8;
+  stroke-width: 2;
+  stroke-dasharray: 3 3;
+}
+
+.slide {
+  transform: translateX(var(--from, 0));
+  animation: slide-to 0.9s var(--ui-ease) forwards;
+}
+
+@keyframes slide-to {
+  to { transform: translateX(0); }
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 10px 0 0;
+  padding: 0;
+  font-size: 12px;
+  color: #4a5d75;
+}
+
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.foot {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #73859e;
+}
+
+.foot a {
+  color: #205fc1;
+  white-space: nowrap;
+}
+
+/* 数字滚动 */
+.count {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+}
+
+.table {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.table summary {
+  cursor: pointer;
+  color: #245aa5;
+  font-size: 12.5px;
+}
+
+.table table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.table th,
+.table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #edf2f8;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.table th:first-child,
+.table td:first-child { text-align: left; }
+
+.table thead th {
+  color: #4a5d75;
+  font-weight: 600;
+  background: #f7fafd;
+}
+
+@media (max-width: 640px) {
+  .figure { padding: 14px 14px 12px; }
+  .title { font-size: 15px; }
+  .tick { font-size: 10px; }
+  .label, .value { font-size: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .line { animation: none; stroke-dashoffset: 0; }
+  .arc { animation: none; opacity: 1; }
+  .seg { animation: none; transform: none; }
+  .dot { animation: none; opacity: 1; }
+  .slide { animation: none; transform: none; }
+}
+
+@media print {
+  .line { animation: none; stroke-dashoffset: 0; }
+  .arc { animation: none; opacity: 1; }
+  .seg { animation: none; transform: none; }
+  .dot { animation: none; opacity: 1; }
+  .slide { animation: none; transform: none; }
+}

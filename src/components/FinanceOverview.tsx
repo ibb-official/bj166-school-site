@@ -1,47 +1,73 @@
 import Link from '@/components/Link';
-import { financeCheckedAt, financeUnit, formatFinanceAmount, latestFinanceBudget, latestFinanceFinal } from '@/data/finance';
+import { amountNumber, formatAmount, getRow, getSchool, HOME_SCHOOL_ID, schoolFinance } from '@/data/school-finance';
 
 export default function FinanceOverview() {
-  const budget = latestFinanceBudget;
-  const final = latestFinanceFinal;
+  const home = getSchool(HOME_SCHOOL_ID);
+  const final = getRow(home, 'final', 2025)!;
+  const budget = getRow(home, 'budget', 2026)!;
+  const procurement = final.procurement ?? {};
+
+  const sixTotal = schoolFinance.schools.reduce((sum, school) => {
+    const row = getRow(school, 'final', 2025);
+    return sum + (row?.expend ? amountNumber(row.expend) : 0);
+  }, 0);
+
   const cards = [
     {
-      title: `${budget.year}年初预算`,
-      href: '/finance/166#budgets',
-      rows: [['支出总预算', budget.total], ['基本支出', budget.basic], ['项目支出', budget.project]]
+      title: '2025 年实际支出',
+      href: '/finance#charts',
+      rows: [['本年支出', final.expend ?? '0'], ['基本支出', final.basic], ['项目支出', final.project]]
     },
     {
-      title: `${final.year}年度决算`,
-      href: '/finance/166#finals',
-      rows: [['本年支出', final.expend], ['基本支出', final.basic], ['项目支出', final.project]]
+      title: '2026 年初安排',
+      href: '/finance#charts',
+      rows: [['支出预算', budget.total ?? '0'], ['基本支出', budget.basic], ['项目支出', budget.project]]
     },
     {
-      title: `${final.year}政府采购决算`,
-      href: '/finance/166#procurement',
-      rows: [['货物采购', final.goods], ['工程采购', final.works], ['服务采购', final.services]]
+      title: '2025 年政府采购',
+      href: '/finance#ledger',
+      rows: [
+        ['货物', procurement.procGoods ?? '0'],
+        ['工程', procurement.procWorks ?? '0'],
+        ['服务', procurement.procServices ?? '0']
+      ]
     }
   ];
 
   return (
     <section className="topic-section" id="finance" aria-labelledby="finance-heading">
-      <div className="sec-title"><h3 id="finance-heading">财政数据</h3><Link className="more" href="/finance">六校总览与原文&gt;&gt;</Link></div>
+      <div className="sec-title">
+        <h3 id="finance-heading">财政数据</h3>
+        <Link className="more" href="/finance">六校经费公开&gt;&gt;</Link>
+      </div>
       <div className="topic-grid">
         {cards.map((card) => (
           <div className="topic-card" key={card.title}>
             <h4><Link href={card.href}>{card.title}</Link></h4>
-            <ul>{card.rows.map(([label, value]) => <li key={label}><Link href={card.href}>{label}：<span style={{ whiteSpace: 'nowrap' }}>{formatFinanceAmount(value)}{financeUnit}</span></Link></li>)}</ul>
+            <ul>
+              {card.rows.map(([label, value]) => (
+                <li key={label}>
+                  <Link href={card.href}>
+                    {label}：<span style={{ whiteSpace: 'nowrap' }}>{formatAmount(value)} 万元</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         ))}
         <div className="topic-card">
-          <h4><Link href="/finance">六校经费公开总览</Link></h4>
+          <h4><Link href="/finance">六校经费公开</Link></h4>
           <ul>
-            <li><Link href="/finance#compare">六校五年收支对比</Link></li>
-            <li><Link href="/finance#annual">逐年原值与政府原文</Link></li>
-            <li><Link href="/finance/166#notes">166中学差异与阅读口径</Link></li>
+            <li><Link href="/finance#charts">六校五年走势与支出构成</Link></li>
+            <li><Link href="/finance#ledger">逐年原值与政府原文</Link></li>
+            <li><Link href="/finance#notes">原文差异与阅读口径</Link></li>
           </ul>
         </div>
       </div>
-      <p className="small-note">上列三卡为166中学最近公开年度，单位：{financeUnit}；展示保留两位小数，原值见详情。另已汇总六所中学五年决算、五年预算，逐项附政府原文页码。预算与决算分年、分口径列示，采购不与本年支出重复相加。166资料核对：{financeCheckedAt}；六校总览核对：2026-12-29。</p>
+      <p className="small-note">
+        前三张卡是 166 中学的数字，单位万元。六校 2025 年实际支出合计 {formatAmount(sixTotal)} 万元。
+        预算与决算分年分口径列示，采购已包含在本年支出里，不重复相加。资料核对：{schoolFinance.meta.checkedAt}。
+      </p>
     </section>
   );
 }

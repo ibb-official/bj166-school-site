@@ -1,0 +1,154 @@
+/* 术语问号按钮与解释气泡 */
+
+.wrap {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.trigger {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin: 0 2px;
+  padding: 0;
+  border: 1px solid #b9cbdf;
+  border-radius: 50%;
+  background: #f4f8fc;
+  color: #245aa5;
+  font: 700 11px/1 var(--font-sans);
+  cursor: pointer;
+  transition: background-color var(--ui-fast) var(--ui-ease),
+    color var(--ui-fast) var(--ui-ease),
+    border-color var(--ui-fast) var(--ui-ease),
+    transform var(--ui-fast) var(--ui-ease);
+}
+
+.trigger:hover,
+.trigger[aria-expanded='true'] {
+  background: #205fc1;
+  border-color: #205fc1;
+  color: #fff;
+}
+
+.trigger:focus-visible {
+  outline: 3px solid rgba(38, 103, 194, 0.45);
+  outline-offset: 2px;
+}
+
+.panel {
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + 8px);
+  left: 50%;
+  width: 292px;
+  max-width: 78vw;
+  transform: translateX(-50%);
+  padding: 13px 15px 12px;
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 12px 34px rgba(16, 54, 111, 0.16);
+  color: #172e4e;
+  font: 400 13px/1.65 var(--font-sans);
+  text-align: left;
+  white-space: normal;
+  animation: term-in 0.18s var(--ui-ease) both;
+}
+
+@keyframes term-in {
+  from { opacity: 0; transform: translateX(-50%) translateY(-4px); }
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.head strong {
+  font-size: 14px;
+  color: #10366f;
+}
+
+.close {
+  appearance: none;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: #73859e;
+  font: 400 17px/1 var(--font-sans);
+  cursor: pointer;
+}
+
+.close:hover { background: #eef3f9; color: #10366f; }
+
+.panel p { margin: 0; }
+
+.plain { color: #172e4e; }
+
+.example,
+.pitfall,
+.official {
+  margin-top: 7px !important;
+  padding-left: 9px;
+  border-left: 2px solid #d7e3ef;
+  color: #4a5d75;
+  font-size: 12.5px;
+}
+
+.pitfall { border-left-color: #e6b96a; }
+
+.official span {
+  display: block;
+  margin-bottom: 2px;
+  color: #73859e;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.official a {
+  display: inline-block;
+  margin-left: 4px;
+  color: #205fc1;
+  white-space: nowrap;
+}
+
+.more {
+  margin-top: 9px !important;
+  font-size: 12px;
+}
+
+.more a { color: #205fc1; }
+
+/* 窄屏：气泡贴左，避免溢出视口 */
+@media (max-width: 720px) {
+  .panel {
+    position: fixed;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    max-width: none;
+    transform: none;
+    padding: 16px 18px calc(18px + env(safe-area-inset-bottom));
+    border-width: 1px 0 0;
+    border-radius: 14px 14px 0 0;
+    animation-name: term-sheet;
+  }
+
+  @keyframes term-sheet {
+    from { opacity: 0; transform: translateY(16px); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel { animation: none; }
+  .trigger { transition: none; }
+}

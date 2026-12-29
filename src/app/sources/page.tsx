@@ -23,8 +23,7 @@ export default function SourcesPage() {
 
       <h3 className="block-t" id="finance">财政公开资料</h3>
       <ul className="source-directory">
-        <li><Link href="/finance">六校经费公开总览与60份原文索引</Link><span>资料核对：2026-12-29 · 166、二中、景山、东直门、171、五中；每校5份年初预算与5份年度决算 PDF，附政府发布页及物理页码。</span></li>
-        <li><Link href="/finance/166#sources">166中学2022—2026年初预算与2021—2025年度决算专项复核</Link><span>166专项核对：2026-11-14 · 10份主校文件，另含政府采购、三公经费与历年原文差异登记；附属小学未合并。</span></li>
+        <li><Link href="/finance">六校经费公开与60份原文索引</Link><span>资料核对：2026-12-29 · 166、二中、景山、东直门、171、五中；每校5份年初预算与5份年度决算 PDF，附政府发布页及物理页码。含政府采购、三公经费与历年原文差异登记；附属小学未合并。</span></li>
       </ul>
 
       <h3 className="block-t" id="history">校史与艺术团资料</h3>

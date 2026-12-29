@@ -29,17 +29,74 @@
     {
      "year": 2022,
      "sourceId": "B2022",
-     "income": "10127.77",
-     "total": "10627.77",
-     "basic": "10456.96",
+     "income": "10,127.77",
+     "total": "10,627.77",
+     "basic": "10,456.96",
      "project": "170.82",
-     "fiscalExpend": "10001.89",
+     "fiscalExpend": "10,001.89",
+     "fiscalBasic": "9,831.07",
+     "fiscalProject": "170.82",
+     "personnel": "9,087.94",
+     "public": "743.13",
+     "carry": "500.00",
+     "function": {
+      "edu": "6,820.01",
+      "social": "1,528.52",
+      "health": "856.90",
+      "housing": "1,422.34"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,001.89",
+      "specialAccount": "125.89"
+     },
+     "procurement": {},
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "11010122T000000436908-064-学校后勤保障",
+       "page": 16,
+       "raw": "11010122T000000436908-064-学校后勤保障",
+       "amount": "73.815",
+       "days": "185",
+       "costCap": "738150",
+       "costCapUnit": "元",
+       "dailyRate": "15",
+       "people": "高中低",
+       "satisfaction": "95"
+      },
+      {
+       "name": "11010122T000000436920-064-校园冰雪运动",
+       "page": 16,
+       "raw": "11010122T000000436920-064-校园冰雪运动",
+       "costCap": "7",
+       "costCapUnit": "万元"
+      },
+      {
+       "name": "11010122T000000496012-064-提前下达市级专项转移支付-金鹏科技团建设",
+       "page": 18,
+       "raw": "11010122T000000496012-064-提前下达市级专项转移支付-金鹏科技团建设",
+       "costCap": "20",
+       "costCapUnit": "万元",
+       "satisfaction": "80"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 10
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 23,
+      "projects": 16
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392851633848.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html"
@@ -47,17 +104,50 @@
     {
      "year": 2023,
      "sourceId": "B2023",
-     "income": "10925.23",
-     "total": "11334.14",
-     "basic": "10994.73",
+     "income": "10,925.23",
+     "total": "11,334.14",
+     "basic": "10,994.73",
      "project": "339.40",
-     "fiscalExpend": "10735.28",
+     "fiscalExpend": "10,735.28",
+     "fiscalBasic": "10,404.78",
+     "fiscalProject": "330.50",
+     "personnel": "9,612.42",
+     "public": "792.36",
+     "carry": "408.91",
+     "function": {
+      "edu": "7,376.29",
+      "social": "1,650.10",
+      "health": "856.87",
+      "housing": "1,450.87"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,735.28",
+      "specialAccount": "189.95"
+     },
+     "procurement": {
+      "procTotal": "83.00",
+      "procGoods": "1.00",
+      "procServices": "82.00"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 10
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 22,
+      "projects": null
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387361238825.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html"
@@ -65,17 +155,72 @@
     {
      "year": 2024,
      "sourceId": "B2024",
-     "income": "11261.26",
-     "total": "11637.62",
-     "basic": "11198.06",
+     "income": "11,261.26",
+     "total": "11,637.62",
+     "basic": "11,198.06",
      "project": "439.57",
-     "fiscalExpend": "11115.34",
+     "fiscalExpend": "11,115.34",
+     "fiscalBasic": "10,702.14",
+     "fiscalProject": "413.20",
+     "personnel": "9,885.46",
+     "public": "816.68",
+     "carry": "376.36",
+     "function": {
+      "edu": "7,691.57",
+      "social": "1,629.91",
+      "health": "845.56",
+      "housing": "1,470.59"
+     },
+     "incomeSource": {
+      "fiscalIncome": "11,115.34",
+      "specialAccount": "145.92"
+     },
+     "procurement": {
+      "procTotal": "140.72",
+      "procGoods": "0.40",
+      "procServices": "140.32"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2024年编外用工经费",
+       "page": 16,
+       "raw": "11010124T000002487383-2024年编外用工经费-064",
+       "amount": "21.582852",
+       "people": "8",
+       "costCap": "215828.52",
+       "costCapUnit": "元/年",
+       "satisfaction": "90"
+      },
+      {
+       "name": "2024年后勤保障经费",
+       "page": 16,
+       "raw": "11010124T000002487573-2024年后勤保障经费-064",
+       "amount": "71.317500",
+       "people": "257",
+       "satisfaction": "95",
+       "days": "185",
+       "costCap": "713175",
+       "costCapUnit": "元"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 10
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 26,
+      "projects": 16
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345179096.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html"
@@ -83,17 +228,72 @@
     {
      "year": 2025,
      "sourceId": "B2025",
-     "income": "11308.05",
-     "total": "11991.97",
-     "basic": "11582.45",
+     "income": "11,308.05",
+     "total": "11,991.97",
+     "basic": "11,582.45",
      "project": "409.52",
-     "fiscalExpend": "11216.93",
+     "fiscalExpend": "11,216.93",
+     "fiscalBasic": "10,807.41",
+     "fiscalProject": "409.52",
+     "personnel": "9,967.03",
+     "public": "840.38",
+     "carry": "683.92",
+     "function": {
+      "edu": "7,965.03",
+      "social": "1,692.28",
+      "health": "852.88",
+      "housing": "1,481.78"
+     },
+     "incomeSource": {
+      "fiscalIncome": "11,143.01",
+      "specialAccount": "155.04",
+      "otherIncome": "10.00"
+     },
+     "procurement": {
+      "procTotal": "132.00",
+      "procServices": "132.00"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "元",
+     "projects": [
+      {
+       "name": "2025年后勤保障经费",
+       "page": 16,
+       "raw": "11010125T000003299267-2025年后勤保障经费-064",
+       "amount": "72.427500",
+       "days": "185",
+       "dailyRate": "15",
+       "costCap": "724275",
+       "costCapUnit": "元",
+       "satisfaction": "90"
+      },
+      {
+       "name": "2025年编外用工经费",
+       "page": 16,
+       "raw": "11010125T000003299450-2025年编外用工经费-064",
+       "amount": "24.247300",
+       "people": "8",
+       "costCap": "242473",
+       "costCapUnit": "元/年",
+       "satisfaction": "90"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 10
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 25,
+      "projects": 16
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502521306.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html"
@@ -101,17 +301,63 @@
     {
      "year": 2026,
      "sourceId": "B2026",
-     "income": "11431.54",
-     "total": "12041.54",
-     "basic": "12005.33",
+     "income": "11,431.54",
+     "total": "12,041.54",
+     "basic": "12,005.33",
      "project": "36.21",
-     "fiscalExpend": "11268.42",
+     "fiscalExpend": "11,268.42",
+     "fiscalBasic": "11,232.21",
+     "fiscalProject": "36.21",
+     "personnel": "10,381.69",
+     "public": "850.52",
+     "carry": "610.00",
+     "function": {
+      "edu": "7,826.17",
+      "social": "1,757.23",
+      "health": "793.38",
+      "housing": "1,664.76"
+     },
+     "incomeSource": {
+      "fiscalIncome": "11,268.42",
+      "specialAccount": "157.12",
+      "otherIncome": "6.00"
+     },
+     "procurement": {
+      "procTotal": "3.24",
+      "procServices": "3.24"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2026年后勤保障经费",
+       "page": 15,
+       "raw": "11010126T000003702006-2026年后勤保障经费-064",
+       "amount": "36.21375",
+       "satisfaction": "95",
+       "people": "261",
+       "costCap": "362137.49",
+       "costCapUnit": "元",
+       "days": "185",
+       "dailyRate": "15"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
+      "fiscalExpend": 9,
+      "personnel": 9,
+      "procure": 7,
+      "three": 13,
+      "assets": 18,
+      "projects": 15
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396248504.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html"
@@ -121,17 +367,96 @@
     {
      "year": 2021,
      "sourceId": "D2021",
-     "income": "11628.21",
-     "expend": "12261.37",
-     "basic": "10902.75",
-     "project": "1358.62",
+     "income": "11,628.21",
+     "expend": "12,261.37",
+     "basic": "10,902.75",
+     "project": "1,358.62",
      "fiscalExpend": "12018.22",
+     "fiscalIncome": "11,494.50",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "10,024.88",
+     "public": "656.52",
+     "incomeBudget": "10,104.76",
+     "expendBudget": "10,104.76",
+     "grandTotal": "12,518.00",
+     "beginCarry": "137.92",
+     "endCarry": "137.92",
+     "function": {
+      "edu": "11,684.79",
+      "social": "576.58"
+     },
+     "incomeSource": {
+      "fiscalIncome": "11,494.50",
+      "upperSubsidy": "15.00",
+      "businessIncome": "118.70",
+      "operatingIncome": "118.70",
+      "otherIncome": "576.58"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "小学教育": {
+       "total": "38.31",
+       "basic": "6.84",
+       "project": "31.47"
+      },
+      "初中教育": {
+       "total": "6,713.40",
+       "basic": "6,399.75",
+       "project": "313.66"
+      },
+      "高中教育": {
+       "total": "4,025.32",
+       "basic": "3,907.16",
+       "project": "118.16"
+      },
+      "其他普通教育支出": {
+       "total": "789.46",
+       "basic": "12.42",
+       "project": "777.04"
+      },
+      "成人高等教育": {
+       "total": "4.00",
+       "basic": "4.00",
+       "project": null
+      },
+      "其他教育费附加安排的支出": {
+       "total": "114.30",
+       "basic": "114.30",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "286.79",
+      "procGoods": "286.79"
+     },
+     "threePublic": "1.28",
+     "threePublicBudget": "5.40",
+     "assets": {},
+     "profile": {},
+     "performance": {
+      "perfProjects": "38",
+      "perfAmount": "842.24"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 25,
+      "performance": 27,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 25
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020241219733109292527.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html"
@@ -139,17 +464,95 @@
     {
      "year": 2022,
      "sourceId": "D2022",
-     "income": "12641.67",
-     "expend": "12755.69",
-     "basic": "12055.73",
+     "income": "12,641.67",
+     "expend": "12,755.69",
+     "basic": "12,055.73",
      "project": "699.96",
      "fiscalExpend": "12561.13",
+     "fiscalIncome": "12,453.05",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "10,871.46",
+     "public": "989.70",
+     "incomeBudget": "10,627.77",
+     "expendBudget": "10,627.77",
+     "grandTotal": "13,600.75",
+     "beginCarry": "845.06",
+     "endCarry": "845.06",
+     "function": {
+      "edu": "8,693.80",
+      "social": "1,717.94",
+      "health": "856.90",
+      "housing": "1,487.05"
+     },
+     "incomeSource": {
+      "fiscalIncome": "12,453.05",
+      "upperSubsidy": "60.00",
+      "businessIncome": "128.62",
+      "operatingIncome": "128.62",
+      "otherIncome": "1,717.95"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "初中教育": {
+       "total": "5,006.59",
+       "basic": "5,002.47",
+       "project": "4.13"
+      },
+      "高中教育": {
+       "total": "2,820.76",
+       "basic": "2,801.50",
+       "project": "19.26"
+      },
+      "其他普通教育支出": {
+       "total": "795.09",
+       "basic": "189.87",
+       "project": "605.22"
+      },
+      "其他教育费附加安排的支出": {
+       "total": "71.36",
+       "basic": "71.36",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "208.74",
+      "procGoods": "208.74"
+     },
+     "threePublic": "0.64",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "8487.50"
+     },
+     "profile": {
+      "students": "2081",
+      "staff": "265",
+      "staffBasis": "实有在职",
+      "retired": "283"
+     },
+     "performance": {
+      "perfProjects": "32",
+      "perfAmount": "671.94"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 23,
+      "performance": 26,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 17
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194504270.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html"
@@ -157,17 +560,87 @@
     {
      "year": 2023,
      "sourceId": "D2023",
-     "income": "12252.20",
-     "expend": "12352.28",
-     "basic": "11200.43",
-     "project": "1151.86",
+     "income": "12,252.20",
+     "expend": "12,352.28",
+     "basic": "11,200.43",
+     "project": "1,151.86",
      "fiscalExpend": "12099.57",
+     "fiscalIncome": "12,099.57",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "10,385.59",
+     "public": "644.03",
+     "incomeBudget": "11,334.14",
+     "expendBudget": "11,334.14",
+     "grandTotal": "13,385.17",
+     "beginCarry": "1,132.97",
+     "endCarry": "1,032.89",
+     "function": {
+      "edu": "8,217.28",
+      "social": "1,843.49",
+      "health": "824.08",
+      "housing": "1,467.44"
+     },
+     "incomeSource": {
+      "fiscalIncome": "12,099.57",
+      "upperSubsidy": "13.00",
+      "businessIncome": "139.64",
+      "otherIncome": "1,843.49"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "初中教育": {
+       "total": "4,492.24",
+       "basic": "4,271.80",
+       "project": "220.44"
+      },
+      "高中教育": {
+       "total": "2,852.78",
+       "basic": "2,727.38",
+       "project": "125.40"
+      },
+      "其他普通教育支出": {
+       "total": "872.26",
+       "basic": "66.25",
+       "project": "806.01"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "202.57",
+      "procGoods": "55.14",
+      "procServices": "147.43",
+      "procSme": "201.93",
+      "procMicro": "201.07"
+     },
+     "threePublic": "0.70",
+     "threePublicBudget": "0.70",
+     "assets": {
+      "fixedAssets": "8411.40"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "46",
+      "perfAmount": "1151.86"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 25,
+      "performance": 28,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893243763.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html"
@@ -180,12 +653,93 @@
      "basic": "11776.990062",
      "project": "1665.506976",
      "fiscalExpend": "12532.081154",
+     "fiscalIncome": "12532.081154",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "10400.664894",
+     "public": "975.756836",
+     "incomeBudget": "11637.623742",
+     "expendBudget": "11637.623742",
+     "grandTotal": "14005.080603",
+     "beginCarry": "0.000000",
+     "endCarry": "562.583565",
+     "function": {
+      "edu": "9252.646154",
+      "social": "1797.292979",
+      "health": "866.537805",
+      "housing": "1526.020100"
+     },
+     "incomeSource": {
+      "fiscalIncome": "12532.081154",
+      "upperSubsidy": "629.340991",
+      "businessIncome": "147.840000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "7.489550"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "初中教育": {
+       "total": "5496.255797",
+       "basic": "4591.510320",
+       "project": "904.745477"
+      },
+      "高中教育": {
+       "total": "3126.489535",
+       "basic": "2995.628858",
+       "project": "130.860677"
+      },
+      "其他普通教育支出": {
+       "total": "629.900822",
+       "basic": "0.000000",
+       "project": "629.900822"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "319.358628",
+      "procGoods": "168.784300",
+      "procWorks": "0.000000",
+      "procServices": "150.574328",
+      "procSme": "318.217068",
+      "procMicro": "318.217068"
+     },
+     "threePublic": "1.265810",
+     "threePublicBudget": "5.400000",
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {
+      "students": "2348",
+      "staff": "262",
+      "staffBasis": "编制教职工",
+      "retired": "282",
+      "cadres": "2",
+      "schoolType": "完全中学"
+     },
+     "performance": {
+      "perfProjects": "45",
+      "perfAmount": "1155.66"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 26,
+      "performance": 29,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914169011.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html"
@@ -193,17 +747,114 @@
     {
      "year": 2025,
      "sourceId": "D2025",
-     "income": "13284.234251",
-     "expend": "13362.636782",
-     "basic": "11842.143420",
-     "project": "1520.493362",
+     "income": "13,284.234251",
+     "expend": "13,362.636782",
+     "basic": "11,842.143420",
+     "project": "1,520.493362",
      "fiscalExpend": "13053.825623",
+     "fiscalIncome": "13,053.825623",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "10,635.185769",
+     "public": "1,099.939492",
+     "incomeBudget": "13,284.234251",
+     "expendBudget": null,
+     "grandTotal": "13,846.817816",
+     "beginCarry": "0.000000",
+     "endCarry": "484.181034",
+     "function": {
+      "edu": "9,278.131757",
+      "social": "1,752.271246",
+      "health": "812.425379",
+      "housing": "1,519.808400"
+     },
+     "incomeSource": {
+      "fiscalIncome": "13,053.825623",
+      "upperSubsidy": "73.793000",
+      "businessIncome": "153.520000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "3.095628"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "初中教育": {
+       "total": "5,362.604438",
+       "basic": "4,846.638683",
+       "project": "515.965755"
+      },
+      "高中教育": {
+       "total": "3,004.684642",
+       "basic": "2,910.999712",
+       "project": "93.684930"
+      },
+      "其他普通教育支出": {
+       "total": "910.842677",
+       "basic": "0.000000",
+       "project": "910.842677"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "2,507.132257",
+      "procGoods": "939.806300",
+      "procWorks": "606.704253",
+      "procServices": "960.621704",
+      "procSme": "2,505.938535",
+      "procMicro": "2,282.519982"
+     },
+     "threePublic": "1.419872",
+     "threePublicBudget": "5.400000",
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {
+      "students": "2388",
+      "staff": "266",
+      "staffBasis": "编制教职工",
+      "retired": "282",
+      "cadres": "2",
+      "schoolType": "完全中学"
+     },
+     "performance": {
+      "perfProjects": "38",
+      "perfAmount": "1318.70"
+     },
+     "education": {
+      "eduBudget": "7240.00",
+      "eduActual": "8969.32",
+      "eduCompletion": "123.88",
+      "eduReason": "年中追加公用经费、项目经费等。"
+     },
+     "threeNote": {
+      "threeReason": "认真贯彻落实中央八项规定精神和厉行节约要求，从严控制“三公”经费开支，全年实际支出比预算有所节约。",
+      "threeVehicles": "2",
+      "abroadGroups": "0",
+      "abroadPersons": "0",
+      "receptionBatches": "0"
+     },
+     "procureNote": {
+      "smeAmount": "2505.94",
+      "smeShare": "99.95",
+      "microAmount": "2282.52",
+      "microShare": "91.04"
+     },
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 8
+      "fiscalExpend": 8,
+      "personnel": 9,
+      "three": 13,
+      "procure": 14,
+      "profile": 16,
+      "assets": 23,
+      "performance": 26,
+      "education": 20,
+      "threeNote": 22,
+      "procureNote": 23
      },
      "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546808816987.pdf",
      "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html"
@@ -332,91 +983,328 @@
      "year": 2022,
      "sourceId": "B2022",
      "income": "11,985.40",
+     "total": "12,435.40",
      "basic": "12,189.58",
      "project": "245.82",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392846631332.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
-     "total": "12,435.40",
-     "fiscalExpend": "",
+     "fiscalExpend": "10,113.56",
+     "fiscalBasic": "9,892.74",
+     "fiscalProject": "220.82",
+     "personnel": "9,070.26",
+     "public": "822.48",
+     "carry": "450.00",
+     "function": {
+      "edu": "8,728.38",
+      "social": "1,471.86",
+      "health": "852.59",
+      "housing": "1,382.57"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,113.56",
+      "specialAccount": "171.84",
+      "operatingIncome": "1,700.00"
+     },
+     "procurement": {
+      "procTotal": "34.60",
+      "procGoods": "34.60"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "11010122T000000436908-064-学校后勤保障",
+       "page": 16,
+       "raw": "11010122T000000436908-064-学校后勤保障",
+       "amount": "68.82",
+       "days": "185",
+       "costCap": "570000",
+       "costCapUnit": "元",
+       "dailyRate": "15",
+       "people": "高中低",
+       "satisfaction": "100"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 23,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392846631332.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html"
     },
     {
      "year": 2023,
      "sourceId": "B2023",
      "income": "12,886.55",
+     "total": "13,286.55",
      "basic": "13,161.73",
      "project": "124.82",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387334822984.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
-     "total": "13,286.55",
-     "fiscalExpend": "",
+     "fiscalExpend": "10,743.27",
+     "fiscalBasic": "10,618.45",
+     "fiscalProject": "124.82",
+     "personnel": "9,764.34",
+     "public": "854.11",
+     "carry": "400.00",
+     "function": {
+      "edu": "9,338.19",
+      "social": "1,605.75",
+      "health": "871.79",
+      "housing": "1,470.82"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,743.27",
+      "specialAccount": "173.28",
+      "operatingIncome": "1,970.00"
+     },
+     "procurement": {
+      "procTotal": "188.00",
+      "procGoods": "27.00",
+      "procServices": "161.00"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 22,
+      "projects": null
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387334822984.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html"
     },
     {
      "year": 2024,
      "sourceId": "B2024",
      "income": "13,357.45",
+     "total": "13,757.45",
      "basic": "13,204.93",
      "project": "552.52",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535342375940.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
-     "total": "13,757.45",
-     "fiscalExpend": "",
+     "fiscalExpend": "11,193.53",
+     "fiscalBasic": "10,696.13",
+     "fiscalProject": "497.40",
+     "personnel": "9,840.11",
+     "public": "856.02",
+     "carry": "400.00",
+     "function": {
+      "edu": "9,931.45",
+      "social": "1,519.64",
+      "health": "851.20",
+      "housing": "1,455.16"
+     },
+     "incomeSource": {
+      "fiscalIncome": "11,193.53",
+      "specialAccount": "173.92",
+      "operatingIncome": "1,990.00"
+     },
+     "procurement": {
+      "procTotal": "148.00",
+      "procGoods": "6.00",
+      "procServices": "142.00"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2024年编外用工经费",
+       "page": 16,
+       "raw": "11010124T000002487383-2024年编外用工经费-064",
+       "amount": "76.702876",
+       "satisfaction": "95",
+       "people": "10",
+       "costCap": "76.71",
+       "costCapUnit": "万元"
+      },
+      {
+       "name": "2024年后勤保障经费",
+       "page": 16,
+       "raw": "11010124T000002487573-2024年后勤保障经费-064",
+       "amount": "68.542500",
+       "costCap": "系统与设备架设方便成本低，一次部署即可免除后期调试的麻烦",
+       "costCapUnit": "",
+       "people": "247",
+       "satisfaction": "95",
+       "days": "185"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 21,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535342375940.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html"
     },
     {
      "year": 2025,
      "sourceId": "B2025",
      "income": "13,594.95",
+     "total": "14,573.47",
      "basic": "14,190.63",
      "project": "382.84",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494085841.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
-     "total": "14,573.47",
-     "fiscalExpend": "",
+     "fiscalExpend": "11,389.23",
+     "fiscalBasic": "11,068.39",
+     "fiscalProject": "320.84",
+     "personnel": "10,203.20",
+     "public": "865.20",
+     "carry": "978.52",
+     "function": {
+      "edu": "10,597.96",
+      "social": "1,570.44",
+      "health": "883.79",
+      "housing": "1,521.28"
+     },
+     "incomeSource": {
+      "fiscalIncome": "11,310.71",
+      "specialAccount": "174.24",
+      "operatingIncome": "2,110.00"
+     },
+     "procurement": {
+      "procTotal": "133.57",
+      "procGoods": "5.20",
+      "procServices": "128.37"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "元",
+     "projects": [
+      {
+       "name": "2025年后勤保障经费",
+       "page": 16,
+       "raw": "11010125T000003299267-2025年后勤保障经费-064",
+       "amount": "69.375000",
+       "people": "250",
+       "days": "185",
+       "satisfaction": "95"
+      },
+      {
+       "name": "2025年编外用工经费",
+       "page": 16,
+       "raw": "11010125T000003299450-2025年编外用工经费-064",
+       "amount": "86.247400",
+       "satisfaction": "90",
+       "people": "10",
+       "costCap": "13",
+       "costCapUnit": "万"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 21,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494085841.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html"
     },
     {
      "year": 2026,
      "sourceId": "B2026",
      "income": "13,632.35",
+     "total": "14,232.35",
      "basic": "14,197.38",
      "project": "34.97",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383290502.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
-     "total": "14,232.35",
-     "fiscalExpend": "",
+     "fiscalExpend": "11,520.83",
+     "fiscalBasic": "11,485.86",
+     "fiscalProject": "34.97",
+     "personnel": "10,617.55",
+     "public": "868.32",
+     "carry": "600.00",
+     "function": {
+      "edu": "10,120.92",
+      "social": "1,597.05",
+      "health": "829.60",
+      "housing": "1,684.77"
+     },
+     "incomeSource": {
+      "fiscalIncome": "11,520.83",
+      "specialAccount": "171.52",
+      "operatingIncome": "1,940.00"
+     },
+     "procurement": {
+      "procTotal": "136.00",
+      "procGoods": "6.00",
+      "procServices": "130.00"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2026年后勤保障经费",
+       "page": 15,
+       "raw": "11010126T000003702006-2026年后勤保障经费-064",
+       "amount": "34.965000",
+       "days": "185",
+       "satisfaction": "95",
+       "people": "252",
+       "costCap": "34.96499",
+       "costCapUnit": "万元",
+       "dailyRate": "15"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 9,
+      "personnel": 9,
+      "procure": 7,
+      "three": 13,
+      "assets": 18,
+      "projects": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383290502.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html"
     }
    ],
    "finals": [
@@ -424,91 +1312,477 @@
      "year": 2021,
      "sourceId": "D2021",
      "income": "14,144.64",
+     "expend": "14,426.39",
      "basic": "11,702.74",
      "project": "686.69",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427686673.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
-     "expend": "14,426.39",
      "fiscalExpend": "12,207.09",
+     "fiscalIncome": "11,959.80",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "10,615.94",
+     "public": "916.96",
+     "incomeBudget": "11,768.36",
+     "expendBudget": "11,768.36",
+     "grandTotal": "14,601.96",
+     "beginCarry": "175.57",
+     "endCarry": "175.57",
+     "function": {
+      "edu": "13,964.20",
+      "social": "462.18"
+     },
+     "incomeSource": {
+      "fiscalIncome": "11,959.80",
+      "upperSubsidy": "169.84",
+      "businessIncome": "169.84",
+      "operatingIncome": "2,015.00",
+      "otherIncome": "462.18"
+     },
+     "otherExpend": "2036.96",
+     "byStage": {
+      "小学教育": {
+       "total": "0.49",
+       "basic": "0.35",
+       "project": "0.14"
+      },
+      "初中教育": {
+       "total": "0.84",
+       "basic": "0.84",
+       "project": null
+      },
+      "高中教育": {
+       "total": "13,385.96",
+       "basic": "11,092.69",
+       "project": "256.32"
+      },
+      "其他普通教育支出": {
+       "total": "497.93",
+       "basic": "164.23",
+       "project": "333.70"
+      },
+      "其他教育费附加安排的支出": {
+       "total": "78.98",
+       "basic": "78.98",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "189.46",
+      "procGoods": "66.07",
+      "procServices": "123.39",
+      "procSme": "189.46"
+     },
+     "threePublic": "1.53",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "10568.32"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "24",
+      "perfAmount": "546.52"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 24,
+      "performance": 26,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 23
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427686673.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html"
     },
     {
      "year": 2022,
      "sourceId": "D2022",
      "income": "15,605.00",
+     "expend": "15,532.58",
      "basic": "12,477.74",
      "project": "1,064.15",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192894947.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
-     "expend": "15,532.58",
      "fiscalExpend": "13,291.79",
+     "fiscalIncome": "13,107.76",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "11,292.20",
+     "public": "953.30",
+     "incomeBudget": "12,435.40",
+     "expendBudget": "12,435.40",
+     "grandTotal": "19,282.48",
+     "beginCarry": "3,632.96",
+     "endCarry": "3,632.96",
+     "function": {
+      "edu": "11,679.86",
+      "social": "1,578.61",
+      "health": "795.01",
+      "housing": "1,479.09"
+     },
+     "incomeSource": {
+      "fiscalIncome": "13,107.76",
+      "upperSubsidy": "172.24",
+      "businessIncome": "172.24",
+      "operatingIncome": "2,305.00",
+      "otherIncome": "1,578.61"
+     },
+     "otherExpend": "1990.69",
+     "byStage": {
+      "高中教育": {
+       "total": "10,597.69",
+       "basic": "8,468.20",
+       "project": "138.80"
+      },
+      "其他普通教育支出": {
+       "total": "979.39",
+       "basic": "156.82",
+       "project": "822.57"
+      },
+      "其他教育费附加安排的支出": {
+       "total": "102.78",
+       "basic": "102.78",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "276.15",
+      "procGoods": "255.19",
+      "procServices": "20.96",
+      "procSme": "276.15",
+      "procMicro": "181.58"
+     },
+     "threePublic": "0.88",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "11032.78"
+     },
+     "profile": {
+      "students": "1187",
+      "staff": "246",
+      "staffBasis": "实有在职",
+      "sites": "1"
+     },
+     "performance": {
+      "perfProjects": "29",
+      "perfAmount": "1050.28"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 23,
+      "performance": 26,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192894947.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html"
     },
     {
      "year": 2023,
      "sourceId": "D2023",
      "income": "15,120.24",
+     "expend": "15,346.88",
      "basic": "12,534.56",
      "project": "832.32",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385896325076.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
-     "expend": "15,346.88",
      "fiscalExpend": "12,953.88",
+     "fiscalIncome": "12,953.88",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "10,926.77",
+     "public": "1,207.57",
+     "incomeBudget": "13,286.55",
+     "expendBudget": "13,286.55",
+     "grandTotal": "20,019.73",
+     "beginCarry": "4,899.49",
+     "endCarry": "4,672.86",
+     "function": {
+      "edu": "11,417.57",
+      "social": "1,601.46",
+      "health": "845.52",
+      "housing": "1,482.33"
+     },
+     "incomeSource": {
+      "fiscalIncome": "12,953.88",
+      "upperSubsidy": "13.00",
+      "businessIncome": "173.36",
+      "operatingIncome": "1,980.00",
+      "otherIncome": "1,601.46"
+     },
+     "otherExpend": "1980.00",
+     "byStage": {
+      "高中教育": {
+       "total": "10,454.52",
+       "basic": "8,349.52",
+       "project": "125.00"
+      },
+      "其他普通教育支出": {
+       "total": "963.04",
+       "basic": "255.72",
+       "project": "707.32"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "509.12",
+      "procGoods": "103.86",
+      "procWorks": "239.30",
+      "procServices": "165.96",
+      "procSme": "508.68",
+      "procMicro": "251.80"
+     },
+     "threePublic": "1.22",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "11047.37"
+     },
+     "profile": {
+      "sites": "1"
+     },
+     "performance": {
+      "perfProjects": "23",
+      "perfAmount": "832.32"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 24,
+      "performance": 27,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385896325076.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html"
     },
     {
      "year": 2024,
      "sourceId": "D2024",
      "income": "14993.693724",
+     "expend": "15633.955041",
      "basic": "12778.272565",
      "project": "780.682476",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910453719.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
-     "expend": "15633.955041",
      "fiscalExpend": "12731.036543",
+     "fiscalIncome": "12731.036543",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "11188.767516",
+     "public": "972.363690",
+     "incomeBudget": "13757.445997",
+     "expendBudget": "13757.445997",
+     "grandTotal": "19666.548802",
+     "beginCarry": "0.000000",
+     "endCarry": "4032.593761",
+     "function": {
+      "edu": "11541.733440",
+      "social": "1686.684626",
+      "health": "857.989691",
+      "housing": "1547.547284"
+     },
+     "incomeSource": {
+      "fiscalIncome": "12731.036543",
+      "upperSubsidy": "0.000000",
+      "businessIncome": "173.840000",
+      "operatingIncome": "2075.000000",
+      "otherIncome": "13.817181"
+     },
+     "otherExpend": "2075.000000",
+     "byStage": {
+      "初中教育": {
+       "total": "0.250000",
+       "basic": "0.250000",
+       "project": "0.000000"
+      },
+      "高中教育": {
+       "total": "11451.417420",
+       "basic": "8685.800964",
+       "project": "690.616456"
+      },
+      "其他普通教育支出": {
+       "total": "90.066020",
+       "basic": "0.000000",
+       "project": "90.066020"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "366.195882",
+      "procGoods": "146.746243",
+      "procWorks": "210.551139",
+      "procServices": "8.898500",
+      "procSme": "155.248689",
+      "procMicro": "155.248689"
+     },
+     "threePublic": "0.938296",
+     "threePublicBudget": "5.400000",
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {
+      "sites": "1"
+     },
+     "performance": {
+      "perfProjects": "22",
+      "perfAmount": "569.91"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 24,
+      "performance": 27,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910453719.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html"
     },
     {
      "year": 2025,
      "sourceId": "D2025",
      "income": "14,917.125009",
+     "expend": "15,381.166723",
      "basic": "15,001.470530",
      "project": "379.696193",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805018099.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
-     "expend": "15,381.166723",
      "fiscalExpend": "12,809.441997",
+     "fiscalIncome": "12,809.441997",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "11,398.075025",
+     "public": "1,031.939647",
+     "incomeBudget": "14,917.125009",
+     "expendBudget": null,
+     "grandTotal": "18,949.718770",
+     "beginCarry": "0.000000",
+     "endCarry": "3,568.552047",
+     "function": {
+      "edu": "11,197.632771",
+      "social": "1,781.747582",
+      "health": "850.764770",
+      "housing": "1,551.021600"
+     },
+     "incomeSource": {
+      "fiscalIncome": "12,809.441997",
+      "upperSubsidy": "0.000000",
+      "businessIncome": "2,097.720000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "9.963012"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "高中教育": {
+       "total": "11,152.591771",
+       "basic": "10,817.936578",
+       "project": "334.655193"
+      },
+      "其他普通教育支出": {
+       "total": "45.041000",
+       "basic": "0.000000",
+       "project": "45.041000"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "157.423001",
+      "procGoods": "32.072550",
+      "procWorks": "0.000000",
+      "procServices": "125.350451",
+      "procSme": "157.208434",
+      "procMicro": "157.208434"
+     },
+     "threePublic": "0.851117",
+     "threePublicBudget": "5.400000",
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {
+      "sites": "1"
+     },
+     "performance": {
+      "perfProjects": "24",
+      "perfAmount": "379.43"
+     },
+     "education": {
+      "eduBudget": "7413.72",
+      "eduActual": "8625.91",
+      "eduCompletion": "116.35",
+      "eduReason": "根据业务需要新增安排部分教学及升级改造项目，年中相应安排财政拨款预算；按照全市统一政策基数调整及人员变动，严格按标准执行，增加预算支出。"
+     },
+     "threeNote": {
+      "threeReason": "认真贯彻落实中央八项规定精神和厉行节约要求，从严控制“三公”经费开支，实施公务用车改革，公务用车费用支出下降。",
+      "threeVehicles": "2",
+      "abroadGroups": "0",
+      "abroadPersons": "0",
+      "receptionBatches": "0"
+     },
+     "procureNote": {
+      "smeAmount": "157.21",
+      "smeShare": "99.87",
+      "microAmount": "157.21",
+      "microShare": "99.87"
+     },
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 8
-     }
+      "fiscalExpend": 8,
+      "personnel": 9,
+      "three": 13,
+      "procure": 14,
+      "profile": 16,
+      "assets": 23,
+      "performance": 26,
+      "education": 19,
+      "threeNote": 22,
+      "procureNote": 23
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805018099.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html"
     }
    ],
    "documents": [
@@ -634,91 +1908,350 @@
      "year": 2022,
      "sourceId": "B2022",
      "income": "14,801.47",
+     "total": "14,846.47",
      "basic": "14,613.19",
      "project": "233.28",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392844137534.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
-     "total": "14,846.47",
-     "fiscalExpend": "",
+     "fiscalExpend": "14,720.43",
+     "fiscalBasic": "14,532.15",
+     "fiscalProject": "188.28",
+     "personnel": "13,307.56",
+     "public": "1,224.59",
+     "carry": "45.00",
+     "function": {
+      "edu": "9,376.73",
+      "social": "2,201.50",
+      "health": "1,254.17",
+      "housing": "2,014.07"
+     },
+     "incomeSource": {
+      "fiscalIncome": "14,720.43",
+      "specialAccount": "81.04"
+     },
+     "procurement": {},
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "11010122T000000436908-064-学校后勤保障",
+       "page": 16,
+       "raw": "11010122T000000436908-064-学校后勤保障",
+       "amount": "106.2825",
+       "costCap": "1062825",
+       "costCapUnit": "元",
+       "people": "高中低",
+       "satisfaction": "95"
+      },
+      {
+       "name": "11010122T000000436920-064-校园冰雪运动",
+       "page": 16,
+       "raw": "11010122T000000436920-064-校园冰雪运动",
+       "costCap": "7",
+       "costCapUnit": "万元"
+      },
+      {
+       "name": "11010122T000000436937-064-金帆团建设",
+       "page": 16,
+       "raw": "11010122T000000436937-064-金帆团建设",
+       "costCap": "450000",
+       "costCapUnit": "元",
+       "satisfaction": "85"
+      },
+      {
+       "name": "11010122T000000494850-064-提前下达市级专项转移支付-金帆艺术团建设",
+       "page": 16,
+       "raw": "11010122T000000494850-064-提前下达市级专项转移支付-金帆艺术团建设",
+       "costCap": "12",
+       "costCapUnit": "万元"
+      },
+      {
+       "name": "11010122T000000494875-064-提前下达市级专项转移支付-金奥运动队建设",
+       "page": 16,
+       "raw": "11010122T000000494875-064-提前下达市级专项转移支付-金奥运动队建设",
+       "costCap": "30",
+       "costCapUnit": "万元"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "5",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 21,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392844137534.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html"
     },
     {
      "year": 2023,
      "sourceId": "B2023",
      "income": "16,819.44",
+     "total": "16,819.44",
      "basic": "16,099.60",
      "project": "719.84",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387370180029.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
-     "total": "16,819.44",
-     "fiscalExpend": "",
+     "fiscalExpend": "16,731.76",
+     "fiscalBasic": "16,011.92",
+     "fiscalProject": "719.84",
+     "personnel": "14,705.80",
+     "public": "1,306.12",
+     "carry": null,
+     "function": {
+      "edu": "10,874.70",
+      "social": "2,433.67",
+      "health": "1,318.09",
+      "housing": "2,192.98"
+     },
+     "incomeSource": {
+      "fiscalIncome": "16,731.76",
+      "specialAccount": "87.68"
+     },
+     "procurement": {
+      "procTotal": "283.60",
+      "procGoods": "11.00",
+      "procServices": "272.60"
+     },
+     "threePublic": "2.70",
+     "threePublicUnit": "万元",
+     "projects": [],
+     "assets": {
+      "vehicles": "1",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 22,
+      "projects": null
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387370180029.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html"
     },
     {
      "year": 2024,
      "sourceId": "B2024",
      "income": "17,861.81",
+     "total": "17,861.81",
      "basic": "17,267.75",
      "project": "594.06",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535340868577.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
-     "total": "17,861.81",
-     "fiscalExpend": "",
+     "fiscalExpend": "17,772.05",
+     "fiscalBasic": "17,177.99",
+     "fiscalProject": "594.06",
+     "personnel": "15,832.67",
+     "public": "1,345.32",
+     "carry": null,
+     "function": {
+      "edu": "11,704.22",
+      "social": "2,493.29",
+      "health": "1,365.86",
+      "housing": "2,298.44"
+     },
+     "incomeSource": {
+      "fiscalIncome": "17,772.05",
+      "specialAccount": "89.76"
+     },
+     "procurement": {
+      "procTotal": "202.60",
+      "procGoods": "20.00",
+      "procServices": "182.60"
+     },
+     "threePublic": "2.70",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2024年编外用工经费",
+       "page": 17,
+       "raw": "11010124T000002487383-2024年编外用工经费-064",
+       "amount": "13.49",
+       "people": "5",
+       "satisfaction": "95",
+       "costCap": "134892.82",
+       "costCapUnit": "元"
+      },
+      {
+       "name": "2024年后勤保障经费",
+       "page": 17,
+       "raw": "11010124T000002487573-2024年后勤保障经费-064",
+       "amount": "113.22",
+       "people": "408",
+       "days": "185",
+       "costCap": "1132200",
+       "costCapUnit": "元",
+       "satisfaction": "99"
+      }
+     ],
+     "assets": {
+      "vehicles": "1",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 5,
       "total": 5,
       "basic": 7,
       "project": 7,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 11,
+      "personnel": 11,
+      "procure": 9,
+      "three": 15,
+      "assets": 25,
+      "projects": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535340868577.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html"
     },
     {
      "year": 2025,
      "sourceId": "B2025",
      "income": "18,068.97",
+     "total": "18,501.94",
      "basic": "17,856.36",
      "project": "645.58",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503913692.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
-     "total": "18,501.94",
-     "fiscalExpend": "",
+     "fiscalExpend": "17,849.61",
+     "fiscalBasic": "17,282.88",
+     "fiscalProject": "566.74",
+     "personnel": "15,909.30",
+     "public": "1,373.58",
+     "carry": "432.97",
+     "function": {
+      "edu": "12,181.64",
+      "social": "2,488.19",
+      "health": "1,375.10",
+      "housing": "2,378.17",
+      "otherFunction": "78.84"
+     },
+     "incomeSource": {
+      "fiscalIncome": "17,813.49",
+      "specialAccount": "96.48",
+      "businessIncome": "150.00",
+      "otherIncome": "9.00"
+     },
+     "procurement": {
+      "procTotal": "302.60",
+      "procGoods": "10.00",
+      "procServices": "292.60"
+     },
+     "threePublic": "2.70",
+     "threePublicUnit": "元",
+     "projects": [
+      {
+       "name": "2025年后勤保障经费",
+       "page": 17,
+       "raw": "11010125T000003299267-2025年后勤保障经费-064",
+       "amount": "113.78",
+       "satisfaction": "95",
+       "costCap": "1137750",
+       "costCapUnit": "元",
+       "people": "410"
+      },
+      {
+       "name": "2025年编外用工经费",
+       "page": 17,
+       "raw": "11010125T000003299450-2025年编外用工经费-064",
+       "amount": "15.15",
+       "people": "5",
+       "costCap": "151546",
+       "costCapUnit": "元",
+       "satisfaction": "95"
+      }
+     ],
+     "assets": {
+      "vehicles": "1",
+      "bigEquipment": "4",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 5,
       "total": 5,
       "basic": 7,
       "project": 7,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 11,
+      "personnel": 11,
+      "procure": 9,
+      "three": 15,
+      "assets": 24,
+      "projects": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503913692.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html"
     },
     {
      "year": 2026,
      "sourceId": "B2026",
      "income": "18,759.47",
+     "total": "19,271.32",
      "basic": "19,211.10",
      "project": "60.22",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531398263793.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
-     "total": "19,271.32",
-     "fiscalExpend": "",
+     "fiscalExpend": "18,493.71",
+     "fiscalBasic": "18,433.49",
+     "fiscalProject": "60.22",
+     "personnel": "16,998.31",
+     "public": "1,435.18",
+     "carry": "511.85",
+     "function": {
+      "edu": "12,644.38",
+      "social": "2,640.47",
+      "health": "1,323.02",
+      "housing": "2,663.44"
+     },
+     "incomeSource": {
+      "fiscalIncome": "18,493.71",
+      "specialAccount": "105.76",
+      "businessIncome": "150.00",
+      "otherIncome": "10.00"
+     },
+     "procurement": {
+      "procTotal": "370.82",
+      "procGoods": "10.00",
+      "procServices": "360.82"
+     },
+     "threePublic": "2.70",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2026年后勤保障经费",
+       "page": 16,
+       "raw": "11010126T000003702006-2026年后勤保障经费-064",
+       "amount": "60.22",
+       "people": "434",
+       "satisfaction": "95",
+       "days": "185"
+      }
+     ],
+     "assets": {
+      "vehicles": "1",
+      "bigEquipment": "2",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 5,
       "total": 5,
       "basic": 7,
       "project": 7,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 19,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531398263793.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html"
     }
    ],
    "finals": [
@@ -726,91 +2259,512 @@
      "year": 2021,
      "sourceId": "D2021",
      "income": "16,888.70",
+     "expend": "17,542.04",
      "basic": "16,230.28",
      "project": "1,311.76",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432517374.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
-     "expend": "17,542.04",
      "fiscalExpend": "17,407.80",
+     "fiscalIncome": "16,807.66",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "14,753.17",
+     "public": "1,477.11",
+     "incomeBudget": "13,758.43",
+     "expendBudget": "13,758.43",
+     "grandTotal": "17,732.91",
+     "beginCarry": "109.83",
+     "endCarry": "109.83",
+     "function": {
+      "edu": "16,801.50",
+      "social": "740.53"
+     },
+     "incomeSource": {
+      "fiscalIncome": "16,807.66",
+      "upperSubsidy": "81.04",
+      "businessIncome": "81.04",
+      "otherIncome": "740.53"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "小学教育": {
+       "total": "5,398.79",
+       "basic": "5,389.25",
+       "project": "9.55"
+      },
+      "初中教育": {
+       "total": "7,087.65",
+       "basic": "6,624.92",
+       "project": "462.73"
+      },
+      "高中教育": {
+       "total": "3,426.12",
+       "basic": "3,410.84",
+       "project": "15.29"
+      },
+      "其他普通教育支出": {
+       "total": "838.91",
+       "basic": "64.75",
+       "project": "774.17"
+      },
+      "其他教育费附加安排的支出": {
+       "total": "50.03",
+       "basic": "50.03",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "311.28",
+      "procGoods": "311.28"
+     },
+     "threePublic": "5.40",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "17520.64"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "38",
+      "perfAmount": "994.68"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 23,
+      "performance": 25,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 22
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432517374.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html"
     },
     {
      "year": 2022,
      "sourceId": "D2022",
      "income": "19,280.15",
+     "expend": "19,364.93",
      "basic": "18,044.42",
      "project": "1,320.51",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192036319.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
-     "expend": "19,364.93",
      "fiscalExpend": "19,271.17",
+     "fiscalIncome": "19,186.39",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "16,132.56",
+     "public": "1,828.11",
+     "incomeBudget": "14,846.47",
+     "expendBudget": "14,846.47",
+     "grandTotal": "19,586.35",
+     "beginCarry": "221.42",
+     "endCarry": "221.42",
+     "function": {
+      "edu": "13,689.41",
+      "social": "2,358.90",
+      "health": "1,157.60",
+      "housing": "2,159.01"
+     },
+     "incomeSource": {
+      "fiscalIncome": "19,186.39",
+      "upperSubsidy": "10.00",
+      "businessIncome": "83.76",
+      "operatingIncome": "83.76",
+      "otherIncome": "2,358.90"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "小学教育": {
+       "total": "3,686.35",
+       "basic": "3,680.35",
+       "project": "6.00"
+      },
+      "初中教育": {
+       "total": "5,770.64",
+       "basic": "5,770.64",
+       "project": null
+      },
+      "高中教育": {
+       "total": "2,434.17",
+       "basic": "2,433.41",
+       "project": "0.76"
+      },
+      "其他普通教育支出": {
+       "total": "1,744.02",
+       "basic": "484.50",
+       "project": "1,259.52"
+      },
+      "其他教育费附加安排的支出": {
+       "total": "54.23",
+       "basic": "54.23",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "843.55",
+      "procGoods": "205.83",
+      "procWorks": "636.95",
+      "procServices": "0.77",
+      "procSme": "843.55",
+      "procMicro": "206.50"
+     },
+     "threePublic": "2.06",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "17,608.08"
+     },
+     "profile": {
+      "students": "3731",
+      "staff": "398",
+      "staffBasis": "实有在职",
+      "retired": "408",
+      "sites": "2",
+      "schoolType": "高级中学"
+     },
+     "performance": {
+      "perfProjects": "38",
+      "perfAmount": "1,320.51"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 24,
+      "performance": 26,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376192036319.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html"
     },
     {
      "year": 2023,
      "sourceId": "D2023",
      "income": "19,132.12",
+     "expend": "19,254.04",
      "basic": "17,509.39",
      "project": "1,744.66",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385898068069.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
-     "expend": "19,254.04",
      "fiscalExpend": "19,082.24",
+     "fiscalIncome": "19,082.24",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "16,227.12",
+     "public": "1,117.47",
+     "incomeBudget": "16,819.44",
+     "expendBudget": "16,819.44",
+     "grandTotal": "19,722.07",
+     "beginCarry": "589.95",
+     "endCarry": "468.03",
+     "function": {
+      "edu": "13,173.87",
+      "social": "2,550.69",
+      "health": "1,280.11",
+      "housing": "2,249.37"
+     },
+     "incomeSource": {
+      "fiscalIncome": "19,082.24",
+      "upperSubsidy": "7.00",
+      "businessIncome": "42.88",
+      "otherIncome": "2,550.69"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "小学教育": {
+       "total": "3,693.58",
+       "basic": "3,342.81",
+       "project": "350.77"
+      },
+      "初中教育": {
+       "total": "5,656.24",
+       "basic": "5,448.31",
+       "project": "207.93"
+      },
+      "高中教育": {
+       "total": "2,287.30",
+       "basic": "2,286.70",
+       "project": "0.61"
+      },
+      "其他普通教育支出": {
+       "total": "1,536.75",
+       "basic": "351.39",
+       "project": "1,185.36"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "486.91",
+      "procGoods": "338.67",
+      "procServices": "148.24",
+      "procSme": "374.25",
+      "procMicro": "374.25"
+     },
+     "threePublic": "0.91",
+     "threePublicBudget": "2.70",
+     "assets": {
+      "fixedAssets": "17699.78"
+     },
+     "profile": {
+      "schoolType": "九年一贯"
+     },
+     "performance": {
+      "perfProjects": "45",
+      "perfAmount": "1744.66"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 25,
+      "performance": 29,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385898068069.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html"
     },
     {
      "year": 2024,
      "sourceId": "D2024",
      "income": "20245.679443",
+     "expend": "20249.428665",
      "basic": "19120.852157",
      "project": "1128.576508",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571915289460.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
-     "expend": "20249.428665",
      "fiscalExpend": "19921.500415",
+     "fiscalIncome": "19942.656415",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "16848.219966",
+     "public": "1965.859941",
+     "incomeBudget": "17861.808363",
+     "expendBudget": "17861.808363",
+     "grandTotal": "20681.290134",
+     "beginCarry": "0.000000",
+     "endCarry": "431.861469",
+     "function": {
+      "edu": "13656.200960",
+      "social": "2798.887772",
+      "health": "1382.774033",
+      "housing": "2390.409900",
+      "otherFunction": "21.156000"
+     },
+     "incomeSource": {
+      "fiscalIncome": "19942.656415",
+      "upperSubsidy": "0.000000",
+      "businessIncome": "288.000000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "15.023028"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "小学教育": {
+       "total": "4394.218680",
+       "basic": "4274.678209",
+       "project": "119.540471"
+      },
+      "初中教育": {
+       "total": "6242.040917",
+       "basic": "5903.178973",
+       "project": "338.861944"
+      },
+      "高中教育": {
+       "total": "2372.123995",
+       "basic": "2370.923270",
+       "project": "1.200725"
+      },
+      "其他普通教育支出": {
+       "total": "647.817368",
+       "basic": "0.000000",
+       "project": "647.817368"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "337.152505",
+      "procGoods": "176.026000",
+      "procWorks": "0.000000",
+      "procServices": "161.126505",
+      "procSme": "337.056700",
+      "procMicro": "337.056700"
+     },
+     "threePublic": "19.499930",
+     "threePublicBudget": "2.700000",
+     "assets": {
+      "vehicles": "1",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {
+      "schoolType": "九年一贯"
+     },
+     "performance": {
+      "perfProjects": "48",
+      "perfAmount": "1128.58"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 26,
+      "performance": 30,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571915289460.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html"
     },
     {
      "year": 2025,
      "sourceId": "D2025",
      "income": "21,970.233859",
+     "expend": "21,950.477025",
      "basic": "19,750.521591",
      "project": "2,199.955434",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546810285041.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
-     "expend": "21,950.477025",
      "fiscalExpend": "20,711.662324",
+     "fiscalIncome": "20,790.243020",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "17,459.365883",
+     "public": "1,964.135803",
+     "incomeBudget": "21,970.233859",
+     "expendBudget": null,
+     "grandTotal": "22,402.095328",
+     "beginCarry": "0.000000",
+     "endCarry": "451.618303",
+     "function": {
+      "edu": "15,312.391328",
+      "social": "2,790.325982",
+      "health": "1,329.016819",
+      "housing": "2,440.162200",
+      "otherFunction": "78.580696"
+     },
+     "incomeSource": {
+      "fiscalIncome": "20,790.243020",
+      "upperSubsidy": "923.327800",
+      "businessIncome": "250.320000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "6.343039"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "小学教育": {
+       "total": "3,852.824439",
+       "basic": "3,827.790198",
+       "project": "25.034241"
+      },
+      "初中教育": {
+       "total": "8,251.518630",
+       "basic": "6,640.117829",
+       "project": "1,611.400801"
+      },
+      "高中教育": {
+       "total": "2,831.334358",
+       "basic": "2,723.108563",
+       "project": "108.225795"
+      },
+      "其他普通教育支出": {
+       "total": "376.713901",
+       "basic": "0.000000",
+       "project": "376.713901"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "4,680.121935",
+      "procGoods": "495.993800",
+      "procWorks": "1,795.880007",
+      "procServices": "2,388.248128",
+      "procSme": "4,375.824169",
+      "procMicro": "434.777652"
+     },
+     "threePublic": "5.405041",
+     "threePublicBudget": "2.700000",
+     "assets": {
+      "vehicles": "1",
+      "bigEquipment": "6",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {
+      "schoolType": "九年一贯"
+     },
+     "performance": {
+      "perfProjects": "40",
+      "perfAmount": "1288.16"
+     },
+     "education": {
+      "eduBudget": "11608.15",
+      "eduActual": "14152.16",
+      "eduCompletion": "121.92",
+      "eduReason": "部分支出年初未申请财政拨款预算，而是按规定通过追加本年度财政拨款结转资金解决。"
+     },
+     "threeNote": {
+      "threeReason": "本年度因公出国（境）经费由财政统筹安排，单位年初预算中未包含此项经费，年中发生赴美国、意大利友好校交流等因公出国（境）事项，在财政统筹额度内进行调剂。",
+      "threeVehicles": "1",
+      "abroadGroups": "2",
+      "abroadPersons": "2",
+      "receptionBatches": "0"
+     },
+     "procureNote": {
+      "smeAmount": "4375.82",
+      "smeShare": "93.50",
+      "microAmount": "434.78",
+      "microShare": "9.29"
+     },
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 8
-     }
+      "fiscalExpend": 8,
+      "personnel": 9,
+      "three": 13,
+      "procure": 14,
+      "profile": 16,
+      "assets": 23,
+      "performance": 26,
+      "education": 19,
+      "threeNote": 22,
+      "procureNote": 23
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546810285041.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html"
     }
    ],
    "documents": [
@@ -936,91 +2890,310 @@
      "year": 2022,
      "sourceId": "B2022",
      "income": "10,989.13",
+     "total": "11,289.13",
      "basic": "11,082.04",
      "project": "207.09",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392877881986.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
-     "total": "11,289.13",
-     "fiscalExpend": "",
+     "fiscalExpend": "10,869.13",
+     "fiscalBasic": "10,662.04",
+     "fiscalProject": "207.09",
+     "personnel": "9,672.72",
+     "public": "989.33",
+     "carry": "300.00",
+     "function": {
+      "edu": "7,188.36",
+      "social": "1,744.89",
+      "health": "896.95",
+      "housing": "1,458.94"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,869.13",
+      "specialAccount": "120.00"
+     },
+     "procurement": {},
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "11010122T000000436908-064-学校后勤保障",
+       "page": 16,
+       "raw": "11010122T000000436908-064-学校后勤保障",
+       "amount": "79.0875",
+       "people": "高中低",
+       "dailyRate": "15",
+       "costCap": "790875",
+       "costCapUnit": "元",
+       "satisfaction": "95"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 30,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392877881986.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html"
     },
     {
      "year": 2023,
      "sourceId": "B2023",
      "income": "12,160.69",
+     "total": "12,483.66",
      "basic": "12,098.28",
      "project": "385.38",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387366233248.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
-     "total": "12,483.66",
-     "fiscalExpend": "",
+     "fiscalExpend": "12,040.69",
+     "fiscalBasic": "11,678.28",
+     "fiscalProject": "362.41",
+     "personnel": "10,639.38",
+     "public": "1,038.91",
+     "carry": "322.97",
+     "function": {
+      "edu": "8,038.41",
+      "social": "1,908.92",
+      "health": "937.29",
+      "housing": "1,599.05"
+     },
+     "incomeSource": {
+      "fiscalIncome": "12,040.69",
+      "specialAccount": "120.00"
+     },
+     "procurement": {
+      "procTotal": "5.00",
+      "procGoods": "5.00"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 22,
+      "projects": null
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387366233248.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html"
     },
     {
      "year": 2024,
      "sourceId": "B2024",
      "income": "12,924.01",
+     "total": "13,124.01",
      "basic": "12,670.60",
      "project": "453.41",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535361047318.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
-     "total": "13,124.01",
-     "fiscalExpend": "",
+     "fiscalExpend": "12,804.01",
+     "fiscalBasic": "12,350.60",
+     "fiscalProject": "453.41",
+     "personnel": "11,280.55",
+     "public": "1,070.05",
+     "carry": "200.00",
+     "function": {
+      "edu": "8,582.56",
+      "social": "1,933.12",
+      "health": "957.86",
+      "housing": "1,650.47"
+     },
+     "incomeSource": {
+      "fiscalIncome": "12,804.01",
+      "specialAccount": "120.00"
+     },
+     "procurement": {
+      "procTotal": "7.01",
+      "procServices": "7.01"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2024年编外用工经费",
+       "page": 16,
+       "raw": "11010124T000002487383-2024年编外用工经费-064",
+       "amount": "41.040000",
+       "costCap": "24.28",
+       "costCapUnit": "万元",
+       "dailyRate": "3800",
+       "satisfaction": "98"
+      },
+      {
+       "name": "2024年后勤保障经费",
+       "page": 16,
+       "raw": "11010124T000002487573-2024年后勤保障经费-064",
+       "amount": "87.135000",
+       "costCap": "132.995",
+       "costCapUnit": "万元",
+       "satisfaction": "90",
+       "dailyRate": "15"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 24,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535361047318.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html"
     },
     {
      "year": 2025,
      "sourceId": "B2025",
      "income": "13,622.24",
+     "total": "14,328.12",
      "basic": "13,878.94",
      "project": "449.19",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503396978.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
-     "total": "14,328.12",
-     "fiscalExpend": "",
+     "fiscalExpend": "13,608.12",
+     "fiscalBasic": "13,158.94",
+     "fiscalProject": "449.19",
+     "personnel": "11,951.30",
+     "public": "1,207.64",
+     "carry": "705.88",
+     "function": {
+      "edu": "9,540.84",
+      "social": "1,958.07",
+      "health": "1,024.45",
+      "housing": "1,804.76"
+     },
+     "incomeSource": {
+      "fiscalIncome": "13,502.24",
+      "specialAccount": "120.00"
+     },
+     "procurement": {},
+     "threePublic": "5.40",
+     "threePublicUnit": "元",
+     "projects": [
+      {
+       "name": "2025年后勤保障经费",
+       "page": 16,
+       "raw": "11010125T000003299267-2025年后勤保障经费-064",
+       "amount": "87.135000",
+       "dailyRate": "15",
+       "people": "314",
+       "costCap": "87.135",
+       "costCapUnit": "万元"
+      },
+      {
+       "name": "2025年编外用工经费",
+       "page": 16,
+       "raw": "11010125T000003299450-2025年编外用工经费-064",
+       "amount": "30.309200",
+       "people": "10",
+       "dailyRate": "3800",
+       "costCap": "15",
+       "costCapUnit": "万元",
+       "satisfaction": "90"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 24,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525503396978.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html"
     },
     {
      "year": 2026,
      "sourceId": "B2026",
      "income": "14,056.71",
+     "total": "14,556.71",
      "basic": "14,512.03",
      "project": "44.68",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531397601347.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
-     "total": "14,556.71",
-     "fiscalExpend": "",
+     "fiscalExpend": "13,936.71",
+     "fiscalBasic": "13,892.03",
+     "fiscalProject": "44.68",
+     "personnel": "12,650.42",
+     "public": "1,241.61",
+     "carry": "500.00",
+     "function": {
+      "edu": "9,566.38",
+      "social": "2,048.15",
+      "health": "975.92",
+      "housing": "1,966.27"
+     },
+     "incomeSource": {
+      "fiscalIncome": "13,936.71",
+      "specialAccount": "120.00"
+     },
+     "procurement": {
+      "procTotal": "6.85",
+      "procServices": "6.85"
+     },
+     "threePublic": "3.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2026年后勤保障经费",
+       "page": 15,
+       "raw": "11010126T000003702006-2026年后勤保障经费-064",
+       "amount": "44.677500",
+       "people": "322",
+       "dailyRate": "15",
+       "satisfaction": "98"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 9,
+      "personnel": 9,
+      "procure": 7,
+      "three": 13,
+      "assets": 18,
+      "projects": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531397601347.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html"
     }
    ],
    "finals": [
@@ -1028,91 +3201,495 @@
      "year": 2021,
      "sourceId": "D2021",
      "income": "13,695.64",
+     "expend": "14,070.56",
      "basic": "12,080.52",
      "project": "1,990.04",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432013113.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
-     "expend": "14,070.56",
      "fiscalExpend": "13,896.97",
+     "fiscalIncome": "13,577.32",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "10,918.36",
+     "public": "988.56",
+     "incomeBudget": "10,464.63",
+     "expendBudget": "10,464.63",
+     "grandTotal": "14,256.84",
+     "beginCarry": "186.28",
+     "endCarry": "186.28",
+     "function": {
+      "edu": "13,315.24",
+      "social": "755.32"
+     },
+     "incomeSource": {
+      "fiscalIncome": "13,577.32",
+      "upperSubsidy": "118.32",
+      "businessIncome": "118.32",
+      "otherIncome": "755.32"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "小学教育": {
+       "total": "0.28",
+       "basic": "0.28",
+       "project": null
+      },
+      "初中教育": {
+       "total": "7,787.84",
+       "basic": "6,698.42",
+       "project": "1,089.42"
+      },
+      "高中教育": {
+       "total": "4,603.75",
+       "basic": "4,592.18",
+       "project": "11.57"
+      },
+      "其他普通教育支出": {
+       "total": "798.46",
+       "basic": "34.60",
+       "project": "763.86"
+      },
+      "成人高等教育": {
+       "total": "5.15",
+       "basic": "5.15",
+       "project": null
+      },
+      "其他教育费附加安排的支出": {
+       "total": "119.76",
+       "basic": "119.76",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "597.36",
+      "procGoods": "597.36"
+     },
+     "threePublic": "3.39",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "23801.34"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "37",
+      "perfAmount": "1826.28"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 24,
+      "performance": 26,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 24
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406432013113.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html"
     },
     {
      "year": 2022,
      "sourceId": "D2022",
      "income": "14,910.81",
+     "expend": "15,145.77",
      "basic": "13,252.39",
      "project": "1,893.37",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376203312314.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
-     "expend": "15,145.77",
      "fiscalExpend": "14,937.84",
+     "fiscalIncome": "14,781.93",
+     "fiscalBasic": "13,044.47",
+     "fiscalProject": "1,893.37",
+     "personnel": "11,897.95",
+     "public": "1,146.52",
+     "incomeBudget": "11,289.14",
+     "expendBudget": "11,289.14",
+     "grandTotal": "15,604.56",
+     "beginCarry": "458.80",
+     "endCarry": "458.80",
+     "function": {
+      "edu": "10,786.41",
+      "social": "1,933.03",
+      "health": "871.94",
+      "housing": "1,554.38"
+     },
+     "incomeSource": {
+      "fiscalIncome": "14,781.93",
+      "upperSubsidy": "128.88",
+      "businessIncome": "128.88",
+      "otherIncome": "1,933.03"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "初中教育": {
+       "total": "5,683.40",
+       "basic": "5,319.90",
+       "project": "363.51"
+      },
+      "高中教育": {
+       "total": "3,519.12",
+       "basic": "3,477.84",
+       "project": "41.29"
+      },
+      "其他普通教育支出": {
+       "total": "1,509.16",
+       "basic": "95.30",
+       "project": "1,413.86"
+      },
+      "成人高等教育": {
+       "total": "0.12",
+       "basic": "0.12",
+       "project": null
+      },
+      "其他教育费附加安排的支出": {
+       "total": "74.61",
+       "basic": "74.61",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {
+      "教育支出": "10,578.49",
+      "社会保障和就业支出": "1,933.03",
+      "卫生健康支出": "871.94",
+      "住房保障支出": "1,554.38"
+     },
+     "procurement": {
+      "procTotal": "495.62",
+      "procGoods": "486.23",
+      "procServices": "9.39"
+     },
+     "threePublic": "0.89",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "24306.83"
+     },
+     "profile": {
+      "students": "2187",
+      "staff": "293",
+      "staffBasis": "实有在职",
+      "retired": "335",
+      "sites": "2"
+     },
+     "performance": {
+      "perfProjects": "43",
+      "perfAmount": "1859.85"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 24,
+      "performance": 26,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376203312314.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html"
     },
     {
      "year": 2023,
      "sourceId": "D2023",
      "income": "14,142.05",
+     "expend": "14,177.81",
      "basic": "12,921.61",
      "project": "1,256.20",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385872259476.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
-     "expend": "14,177.81",
      "fiscalExpend": "13,998.25",
+     "fiscalIncome": "13,998.25",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "11,650.66",
+     "public": "1,098.39",
+     "incomeBudget": "12,483.66",
+     "expendBudget": "12,483.66",
+     "grandTotal": "15,011.02",
+     "beginCarry": "868.97",
+     "endCarry": "833.21",
+     "function": {
+      "edu": "9,619.65",
+      "social": "2,042.52",
+      "health": "893.34",
+      "housing": "1,622.29"
+     },
+     "incomeSource": {
+      "fiscalIncome": "13,998.25",
+      "upperSubsidy": "7.00",
+      "businessIncome": "136.80",
+      "otherIncome": "2,042.52"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "初中教育": {
+       "total": "5,304.38",
+       "basic": "5,062.19",
+       "project": "242.19"
+      },
+      "高中教育": {
+       "total": "3,077.96",
+       "basic": "3,077.01",
+       "project": "0.96"
+      },
+      "其他普通教育支出": {
+       "total": "1,237.31",
+       "basic": "224.26",
+       "project": "1,013.05"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "270.89",
+      "procGoods": "42.45",
+      "procWorks": "166.58",
+      "procServices": "61.85",
+      "procSme": "270.53",
+      "procMicro": "103.95"
+     },
+     "threePublic": "0.82",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "24441.16"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "41",
+      "perfAmount": "1256.7"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 25,
+      "performance": 29,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385872259476.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html"
     },
     {
      "year": 2024,
      "sourceId": "D2024",
      "income": "16839.291346",
+     "expend": "16883.016355",
      "basic": "13897.352077",
      "project": "2985.664278",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914904312.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
-     "expend": "16883.016355",
      "fiscalExpend": "16692.096948",
+     "fiscalIncome": "16692.096948",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "12382.749557",
+     "public": "1323.683113",
+     "incomeBudget": "13124.008222",
+     "expendBudget": "13124.008222",
+     "grandTotal": "17449.459724",
+     "beginCarry": "0.000000",
+     "endCarry": "566.443369",
+     "function": {
+      "edu": "12030.011224",
+      "social": "2164.016245",
+      "health": "952.188286",
+      "housing": "1736.800600"
+     },
+     "incomeSource": {
+      "fiscalIncome": "16692.096948",
+      "upperSubsidy": "0.000000",
+      "businessIncome": "142.960000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "4.234398"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "初中教育": {
+       "total": "8135.141117",
+       "basic": "6011.738921",
+       "project": "2123.402196"
+      },
+      "高中教育": {
+       "total": "2994.692215",
+       "basic": "2992.925455",
+       "project": "1.766760"
+      },
+      "其他普通教育支出": {
+       "total": "900.177892",
+       "basic": "39.682570",
+       "project": "860.495322"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "188.377800",
+      "procGoods": "188.377800",
+      "procWorks": "0.000000",
+      "procServices": "0.000000",
+      "procSme": "188.377800",
+      "procMicro": "188.377800"
+     },
+     "threePublic": "0.645858",
+     "threePublicBudget": "5.400000",
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "36",
+      "perfAmount": "2985.66"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 25,
+      "performance": 28,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914904312.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html"
     },
     {
      "year": 2025,
      "sourceId": "D2025",
      "income": "14,967.936600",
+     "expend": "14,996.656419",
      "basic": "14,358.648582",
      "project": "638.007837",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809861153.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
-     "expend": "14,996.656419",
      "fiscalExpend": "14,814.017172",
+     "fiscalIncome": "14,818.976600",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "12,826.376477",
+     "public": "1,354.592286",
+     "incomeBudget": "14,967.936600",
+     "expendBudget": null,
+     "grandTotal": "15,534.379969",
+     "beginCarry": "0.000000",
+     "endCarry": "537.723550",
+     "function": {
+      "edu": "10,192.526070",
+      "social": "2,077.555210",
+      "health": "930.736111",
+      "housing": "1,790.879600",
+      "otherFunction": "4.959428"
+     },
+     "incomeSource": {
+      "fiscalIncome": "14,818.976600",
+      "upperSubsidy": "0.000000",
+      "businessIncome": "148.960000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "0.000000"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "初中教育": {
+       "total": "6,990.616731",
+       "basic": "6,799.446526",
+       "project": "191.170205"
+      },
+      "高中教育": {
+       "total": "2,762.588865",
+       "basic": "2,760.031135",
+       "project": "2.557730"
+      },
+      "其他普通教育支出": {
+       "total": "439.320474",
+       "basic": "0.000000",
+       "project": "439.320474"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "126.906700",
+      "procGoods": "126.906700",
+      "procWorks": "0.000000",
+      "procServices": "0.000000",
+      "procSme": "126.906700",
+      "procMicro": "126.906700"
+     },
+     "threePublic": "1.101090",
+     "threePublicBudget": "5.400000",
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "38",
+      "perfAmount": "638.00"
+     },
+     "education": {
+      "eduBudget": "8820.84",
+      "eduActual": "10014.84",
+      "eduCompletion": "113.53"
+     },
+     "threeNote": {
+      "threeReason": "更换了新能源汽车，降低了燃料费维修费等费用。",
+      "threeVehicles": "2",
+      "abroadGroups": "0",
+      "abroadPersons": "0",
+      "receptionBatches": "0"
+     },
+     "procureNote": {
+      "smeAmount": "126.91",
+      "smeShare": "100",
+      "microAmount": "126.91",
+      "microShare": "100"
+     },
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 8
-     }
+      "fiscalExpend": 8,
+      "personnel": 9,
+      "three": 13,
+      "procure": 14,
+      "profile": 16,
+      "assets": 23,
+      "performance": 26,
+      "education": 19,
+      "threeNote": 22,
+      "procureNote": 23
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809861153.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html"
     }
    ],
    "documents": [
@@ -1238,91 +3815,323 @@
      "year": 2022,
      "sourceId": "B2022",
      "income": "17,773.63",
+     "total": "18,191.63",
      "basic": "17,950.71",
      "project": "240.92",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392852631581.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
-     "total": "18,191.63",
-     "fiscalExpend": "",
+     "fiscalExpend": "17,628.03",
+     "fiscalBasic": "17,405.11",
+     "fiscalProject": "222.92",
+     "personnel": "15,763.82",
+     "public": "1,641.29",
+     "carry": "418.00",
+     "function": {
+      "edu": "11,668.25",
+      "social": "2,590.88",
+      "health": "1,491.21",
+      "housing": "2,441.29"
+     },
+     "incomeSource": {
+      "fiscalIncome": "17,628.03",
+      "specialAccount": "145.60"
+     },
+     "procurement": {},
+     "threePublic": "8.10",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "11010122T000000436908-064-学校后勤保障",
+       "page": 17,
+       "raw": "11010122T000000436908-064-学校后勤保障",
+       "amount": "132.9225",
+       "days": "185",
+       "dailyRate": "15",
+       "costCap": "1329225",
+       "costCapUnit": "元",
+       "people": "4100",
+       "satisfaction": "95"
+      },
+      {
+       "name": "11010122T000000436942-064-金鹏团建设",
+       "page": 19,
+       "raw": "11010122T000000436942-064-金鹏团建设",
+       "costCap": "250000",
+       "costCapUnit": "元",
+       "satisfaction": "95"
+      },
+      {
+       "name": "11010122T000000496012-064-提前下达市级专项转移支付-金鹏科技团建设",
+       "page": 21,
+       "raw": "11010122T000000496012-064-提前下达市级专项转移支付-金鹏科技团建设",
+       "costCap": "20",
+       "costCapUnit": "万元",
+       "satisfaction": "95"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
-      "basic": 7,
-      "project": 7,
-      "fiscalExpend": 0
-     }
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 11,
+      "personnel": 11,
+      "procure": 9,
+      "three": 15,
+      "assets": 26,
+      "projects": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392852631581.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html"
     },
     {
      "year": 2023,
      "sourceId": "B2023",
      "income": "19,693.07",
+     "total": "20,093.07",
      "basic": "19,487.83",
      "project": "605.24",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387362827737.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
-     "total": "20,093.07",
-     "fiscalExpend": "",
+     "fiscalExpend": "19,545.07",
+     "fiscalBasic": "18,939.83",
+     "fiscalProject": "605.24",
+     "personnel": "17,250.11",
+     "public": "1,689.72",
+     "carry": "400.00",
+     "function": {
+      "edu": "13,044.11",
+      "social": "2,868.00",
+      "health": "1,542.92",
+      "housing": "2,638.04"
+     },
+     "incomeSource": {
+      "fiscalIncome": "19,545.07",
+      "specialAccount": "148.00"
+     },
+     "procurement": {},
+     "threePublic": "8.10",
+     "threePublicUnit": "万元",
+     "projects": [],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
-      "basic": 7,
-      "project": 7,
-      "fiscalExpend": 0
-     }
+      "basic": 6,
+      "project": 6,
+      "fiscalExpend": 11,
+      "personnel": 11,
+      "procure": 9,
+      "three": 15,
+      "assets": 24,
+      "projects": null
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387362827737.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html"
     },
     {
      "year": 2024,
      "sourceId": "B2024",
      "income": "20,364.71",
+     "total": "20,564.71",
      "basic": "19,746.38",
      "project": "818.33",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345477268.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
-     "total": "20,564.71",
-     "fiscalExpend": "",
+     "fiscalExpend": "20,214.63",
+     "fiscalBasic": "19,396.30",
+     "fiscalProject": "818.33",
+     "personnel": "17,680.08",
+     "public": "1,716.22",
+     "carry": "200.00",
+     "function": {
+      "edu": "13,574.59",
+      "social": "2,811.56",
+      "health": "1,523.31",
+      "housing": "2,655.24"
+     },
+     "incomeSource": {
+      "fiscalIncome": "20,214.63",
+      "specialAccount": "150.08"
+     },
+     "procurement": {
+      "procTotal": "5.00",
+      "procGoods": "5.00"
+     },
+     "threePublic": "8.10",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2024年编外用工经费",
+       "page": 17,
+       "raw": "11010124T000002487383-2024年编外用工经费-064",
+       "amount": "37.769991",
+       "satisfaction": "98"
+      },
+      {
+       "name": "2024年后勤保障经费",
+       "page": 17,
+       "raw": "11010124T000002487573-2024年后勤保障经费-064",
+       "amount": "129.037500",
+       "people": "465",
+       "days": "185",
+       "satisfaction": "95"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 5,
       "total": 5,
       "basic": 7,
       "project": 7,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 11,
+      "personnel": 11,
+      "procure": 9,
+      "three": 15,
+      "assets": 26,
+      "projects": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535345477268.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html"
     },
     {
      "year": 2025,
      "sourceId": "B2025",
      "income": "19,879.63",
+     "total": "20,004.43",
      "basic": "19,450.20",
      "project": "554.23",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502883168.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
-     "total": "20,004.43",
-     "fiscalExpend": "",
+     "fiscalExpend": "19,734.99",
+     "fiscalBasic": "19,180.76",
+     "fiscalProject": "554.23",
+     "personnel": "17,390.90",
+     "public": "1,789.86",
+     "carry": "124.80",
+     "function": {
+      "edu": "13,131.64",
+      "social": "2,743.60",
+      "health": "1,499.89",
+      "housing": "2,629.30"
+     },
+     "incomeSource": {
+      "fiscalIncome": "19,720.19",
+      "specialAccount": "152.64",
+      "otherIncome": "6.80"
+     },
+     "procurement": {
+      "procTotal": "1.00",
+      "procServices": "1.00"
+     },
+     "threePublic": "8.10",
+     "threePublicUnit": "元",
+     "projects": [
+      {
+       "name": "2025年后勤保障经费",
+       "page": 17,
+       "raw": "11010125T000003299267-2025年后勤保障经费-064",
+       "amount": "125.985000",
+       "satisfaction": "95",
+       "days": "185"
+      },
+      {
+       "name": "2025年编外用工经费",
+       "page": 17,
+       "raw": "11010125T000003299450-2025年编外用工经费-064",
+       "amount": "42.432900",
+       "satisfaction": "95",
+       "people": "3000",
+       "costCap": "2093580",
+       "costCapUnit": "元"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 5,
       "total": 5,
       "basic": 7,
       "project": 7,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 11,
+      "personnel": 11,
+      "procure": 9,
+      "three": 15,
+      "assets": 25,
+      "projects": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525502883168.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html"
     },
     {
      "year": 2026,
      "sourceId": "B2026",
      "income": "20,346.86",
+     "total": "20,472.80",
      "basic": "20,407.17",
      "project": "65.63",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396787048.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
-     "total": "20,472.80",
-     "fiscalExpend": "",
+     "fiscalExpend": "20,184.70",
+     "fiscalBasic": "20,119.07",
+     "fiscalProject": "65.63",
+     "personnel": "18,267.96",
+     "public": "1,851.12",
+     "carry": "125.94",
+     "function": {
+      "edu": "13,229.52",
+      "social": "2,859.90",
+      "health": "1,404.15",
+      "housing": "2,979.25"
+     },
+     "incomeSource": {
+      "fiscalIncome": "20,184.70",
+      "specialAccount": "156.16",
+      "otherIncome": "6.00"
+     },
+     "procurement": {
+      "procTotal": "2.10",
+      "procServices": "2.10"
+     },
+     "threePublic": "6.10",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2026年后勤保障经费",
+       "page": 16,
+       "raw": "11010126T000003702006-2026年后勤保障经费-064",
+       "amount": "65.628750",
+       "people": "473",
+       "costCap": "656287.49",
+       "costCapUnit": "元",
+       "satisfaction": "95"
+      }
+     ],
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 5,
       "total": 5,
       "basic": 7,
       "project": 7,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 19,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396787048.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html"
     }
    ],
    "finals": [
@@ -1330,91 +4139,509 @@
      "year": 2021,
      "sourceId": "D2021",
      "income": "22,187.88",
+     "expend": "22,832.74",
      "basic": "19,919.15",
      "project": "2,913.59",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406431515563.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
-     "expend": "22,832.74",
      "fiscalExpend": "22,422.60",
+     "fiscalIncome": "21,940.96",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "17,555.28",
+     "public": "2,035.76",
+     "incomeBudget": "17,666.94",
+     "expendBudget": "17,666.94",
+     "grandTotal": "23,559.43",
+     "beginCarry": "726.69",
+     "endCarry": "726.69",
+     "function": {
+      "edu": "22,054.62",
+      "social": "778.12"
+     },
+     "incomeSource": {
+      "fiscalIncome": "21,940.96",
+      "upperSubsidy": "141.23",
+      "businessIncome": "141.23",
+      "operatingIncome": "105.69",
+      "otherIncome": "778.12"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "小学教育": {
+       "total": "83.08",
+       "basic": "83.08",
+       "project": null
+      },
+      "初中教育": {
+       "total": "13,318.16",
+       "basic": "12,765.46",
+       "project": "552.70"
+      },
+      "高中教育": {
+       "total": "6,012.35",
+       "basic": "5,999.63",
+       "project": "12.72"
+      },
+      "其他普通教育支出": {
+       "total": "2,476.71",
+       "basic": "375.94",
+       "project": "2,100.77"
+      },
+      "成人高等教育": {
+       "total": "1.87",
+       "basic": "1.87",
+       "project": null
+      },
+      "其他教育费附加安排的支出": {
+       "total": "162.45",
+       "basic": "162.45",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "1,991.67",
+      "procGoods": "1,540.48",
+      "procWorks": "451.19"
+     },
+     "threePublic": "3.36",
+     "threePublicBudget": "8.10",
+     "assets": {
+      "fixedAssets": "30449.67"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "41",
+      "perfAmount": "2093.91"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 24,
+      "performance": 26,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 23
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406431515563.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html"
     },
     {
      "year": 2022,
      "sourceId": "D2022",
      "income": "22,914.03",
+     "expend": "23,364.97",
      "basic": "21,972.28",
      "project": "1,392.69",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194861955.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
-     "expend": "23,364.97",
      "fiscalExpend": "23,201.03",
+     "fiscalIncome": "22,754.30",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "19,419.23",
+     "public": "2,407.09",
+     "incomeBudget": "18,191.63",
+     "expendBudget": "18,191.63",
+     "grandTotal": "24,069.43",
+     "beginCarry": "704.46",
+     "endCarry": "704.46",
+     "function": {
+      "edu": "16,530.18",
+      "social": "2,827.59",
+      "health": "1,372.69",
+      "housing": "2,634.52"
+     },
+     "incomeSource": {
+      "fiscalIncome": "22,754.30",
+      "upperSubsidy": "145.96",
+      "businessIncome": "145.96",
+      "operatingIncome": "13.77",
+      "otherIncome": "2,827.59"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "初中教育": {
+       "total": "9,963.56",
+       "basic": "9,800.64",
+       "project": "162.92"
+      },
+      "高中教育": {
+       "total": "4,706.56",
+       "basic": "4,627.64",
+       "project": "78.93"
+      },
+      "其他普通教育支出": {
+       "total": "1,784.78",
+       "basic": "709.22",
+       "project": "1,075.57"
+      },
+      "成人高等教育": {
+       "total": "0.52",
+       "basic": "0.52",
+       "project": null
+      },
+      "其他教育费附加安排的支出": {
+       "total": "74.76",
+       "basic": "74.76",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "535.15",
+      "procGoods": "448.06",
+      "procWorks": "87.09"
+     },
+     "threePublic": "0.88",
+     "threePublicBudget": "8.10",
+     "assets": {
+      "fixedAssets": "30775.82"
+     },
+     "profile": {
+      "students": "3283",
+      "staff": "473",
+      "staffBasis": "实有在职",
+      "retired": "375",
+      "sites": "3"
+     },
+     "performance": {
+      "perfProjects": "44",
+      "perfAmount": "1392.69"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 24,
+      "performance": 26,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194861955.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html"
     },
     {
      "year": 2023,
      "sourceId": "D2023",
      "income": "22,721.80",
+     "expend": "22,759.17",
      "basic": "21,116.81",
      "project": "1,642.37",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385892501984.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
-     "expend": "22,759.17",
      "fiscalExpend": "22,534.89",
+     "fiscalIncome": "22,534.89",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "18,608.06",
+     "public": "2,293.46",
+     "incomeBudget": "20,093.07",
+     "expendBudget": "20,093.07",
+     "grandTotal": "23,549.95",
+     "beginCarry": "828.15",
+     "endCarry": "790.78",
+     "function": {
+      "edu": "15,616.38",
+      "social": "2,959.75",
+      "health": "1,516.08",
+      "housing": "2,666.96"
+     },
+     "incomeSource": {
+      "fiscalIncome": "22,534.89",
+      "upperSubsidy": "9.00",
+      "businessIncome": "147.91",
+      "operatingIncome": "29.99",
+      "otherIncome": "2,959.75"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "初中教育": {
+       "total": "9,127.45",
+       "basic": "8,571.13",
+       "project": "556.33"
+      },
+      "高中教育": {
+       "total": "4,486.59",
+       "basic": "4,428.65",
+       "project": "57.94"
+      },
+      "其他普通教育支出": {
+       "total": "2,002.34",
+       "basic": "974.24",
+       "project": "1,028.10"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "235.55",
+      "procGoods": "108.90",
+      "procServices": "126.65",
+      "procSme": "234.31",
+      "procMicro": "108.29"
+     },
+     "threePublic": "2.04",
+     "threePublicBudget": "8.10",
+     "assets": {
+      "fixedAssets": "31028.67"
+     },
+     "profile": {
+      "sites": "3"
+     },
+     "performance": {
+      "perfProjects": "47",
+      "perfAmount": "1642.37"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 25,
+      "performance": 29,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385892501984.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html"
     },
     {
      "year": 2024,
      "sourceId": "D2024",
      "income": "22991.780675",
+     "expend": "23154.755689",
      "basic": "21648.912420",
      "project": "1505.843269",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914404686.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
-     "expend": "23154.755689",
      "fiscalExpend": "22825.619797",
+     "fiscalIncome": "22825.619797",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "18583.529365",
+     "public": "2736.247163",
+     "incomeBudget": "20564.709206",
+     "expendBudget": "20564.709206",
+     "grandTotal": "23319.357986",
+     "beginCarry": "0.000000",
+     "endCarry": "164.602297",
+     "function": {
+      "edu": "15699.006987",
+      "social": "3176.208032",
+      "health": "1535.226370",
+      "housing": "2744.314300"
+     },
+     "incomeSource": {
+      "fiscalIncome": "22825.619797",
+      "upperSubsidy": "0.000000",
+      "businessIncome": "150.320000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "15.840878"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "初中教育": {
+       "total": "10424.174710",
+       "basic": "9696.368932",
+       "project": "727.805778"
+      },
+      "高中教育": {
+       "total": "4499.176926",
+       "basic": "4496.794786",
+       "project": "2.382140"
+      },
+      "其他普通教育支出": {
+       "total": "775.655351",
+       "basic": "0.000000",
+       "project": "775.655351"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "694.810437",
+      "procGoods": "87.008500",
+      "procWorks": "493.722307",
+      "procServices": "114.079630",
+      "procSme": "656.316979",
+      "procMicro": "87.058472"
+     },
+     "threePublic": "2.185709",
+     "threePublicBudget": "8.100000",
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {
+      "students": "3564",
+      "staff": "454",
+      "staffBasis": "实有在职",
+      "retired": "386",
+      "cadres": "3",
+      "sites": "3"
+     },
+     "performance": {
+      "perfProjects": "43",
+      "perfAmount": "1505.84"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 25,
+      "performance": 28,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571914404686.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html"
     },
     {
      "year": 2025,
      "sourceId": "D2025",
      "income": "23,543.572342",
+     "expend": "23,528.541301",
      "basic": "21,178.231535",
      "project": "2,350.309766",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809360713.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
-     "expend": "23,528.541301",
      "fiscalExpend": "23,382.950786",
+     "fiscalIncome": "23,382.950786",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "18,638.030888",
+     "public": "2,394.610132",
+     "incomeBudget": "23,543.572342",
+     "expendBudget": null,
+     "grandTotal": "23,669.512063",
+     "beginCarry": "0.000000",
+     "endCarry": "140.970762",
+     "function": {
+      "edu": "16,663.290199",
+      "social": "2,844.979814",
+      "health": "1,349.407788",
+      "housing": "2,670.863500"
+     },
+     "incomeSource": {
+      "fiscalIncome": "23,382.950786",
+      "upperSubsidy": "0.000000",
+      "businessIncome": "154.800000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "5.821556"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "初中教育": {
+       "total": "11,245.446830",
+       "basic": "9,878.921207",
+       "project": "1,366.525623"
+      },
+      "高中教育": {
+       "total": "4,435.234226",
+       "basic": "4,434.059226",
+       "project": "1.175000"
+      },
+      "其他普通教育支出": {
+       "total": "982.609143",
+       "basic": "0.000000",
+       "project": "982.609143"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "4,719.420945",
+      "procGoods": "486.490390",
+      "procWorks": "1,820.115371",
+      "procServices": "2,412.815184",
+      "procSme": "2,631.767890",
+      "procMicro": "865.394780"
+     },
+     "threePublic": "1.764765",
+     "threePublicBudget": "8.100000",
+     "assets": {
+      "vehicles": "3",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {
+      "students": "3818",
+      "staff": "473",
+      "staffBasis": "实有在职",
+      "retired": "384",
+      "cadres": "3",
+      "sites": "4"
+     },
+     "performance": {
+      "perfProjects": "45",
+      "perfAmount": "2350.31"
+     },
+     "education": {
+      "eduBudget": "12862.20",
+      "eduActual": "16517.70",
+      "eduCompletion": "128.42",
+      "eduReason": "部分支出年初未申请财政拨款预算，而是按规定通过追加本年度财政拨款资金解决。"
+     },
+     "threeNote": {
+      "threeReason": "认真贯彻落实中央八项规定精神和厉行节约要求，从严控制“三公”经费开支，全年实际支出比预算有所节约。",
+      "threeVehicles": "3",
+      "abroadGroups": "0",
+      "abroadPersons": "0",
+      "receptionBatches": "0"
+     },
+     "procureNote": {
+      "smeAmount": "2631.77",
+      "smeShare": "55.76",
+      "microAmount": "865.39",
+      "microShare": "18.34"
+     },
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 8
-     }
+      "fiscalExpend": 8,
+      "personnel": 9,
+      "three": 13,
+      "procure": 14,
+      "profile": 16,
+      "assets": 23,
+      "performance": 26,
+      "education": 19,
+      "threeNote": 22,
+      "procureNote": 23
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546809360713.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html"
     }
    ],
    "documents": [
@@ -1540,91 +4767,346 @@
      "year": 2022,
      "sourceId": "B2022",
      "income": "7,504.96",
+     "total": "7,614.96",
      "basic": "7,469.73",
      "project": "145.23",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392850382009.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html",
-     "total": "7,614.96",
-     "fiscalExpend": "",
+     "fiscalExpend": "7,359.84",
+     "fiscalBasic": "7,214.61",
+     "fiscalProject": "145.23",
+     "personnel": "6,633.06",
+     "public": "581.55",
+     "carry": "110.00",
+     "function": {
+      "edu": "4,711.23",
+      "social": "1,355.40",
+      "health": "594.81",
+      "housing": "953.51"
+     },
+     "incomeSource": {
+      "fiscalIncome": "7,359.84",
+      "specialAccount": "145.12"
+     },
+     "procurement": {},
+     "threePublic": "5.40",
+     "threePublicUnit": "元",
+     "projects": [
+      {
+       "name": "11010122T000000436908-064-学校后勤保障",
+       "page": 16,
+       "raw": "11010122T000000436908-064-学校后勤保障",
+       "amount": "50.2275",
+       "people": "高中低",
+       "dailyRate": "15",
+       "costCap": "502275",
+       "costCapUnit": "元",
+       "satisfaction": "95"
+      },
+      {
+       "name": "11010122T000000436942-064-金鹏团建设",
+       "page": 16,
+       "raw": "11010122T000000436942-064-金鹏团建设",
+       "costCap": "15",
+       "costCapUnit": "万元",
+       "satisfaction": "96"
+      },
+      {
+       "name": "11010122T000000494850-064-提前下达市级专项转移支付-金帆艺术团建设",
+       "page": 16,
+       "raw": "11010122T000000494850-064-提前下达市级专项转移支付-金帆艺术团建设",
+       "costCap": "300000",
+       "costCapUnit": "元",
+       "satisfaction": "95"
+      },
+      {
+       "name": "11010122T000000494875-064-提前下达市级专项转移支付-金奥运动队建设",
+       "page": 16,
+       "raw": "11010122T000000494875-064-提前下达市级专项转移支付-金奥运动队建设",
+       "costCap": "300000",
+       "costCapUnit": "元",
+       "satisfaction": "95"
+      },
+      {
+       "name": "11010122T000000496012-064-提前下达市级专项转移支付-金鹏科技团建设",
+       "page": 16,
+       "raw": "11010122T000000496012-064-提前下达市级专项转移支付-金鹏科技团建设",
+       "costCap": "20",
+       "costCapUnit": "万元",
+       "satisfaction": "95"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 20,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/P020230405392850382009.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2022nys/qzf2022ys/202201/t20220120_2976539.html"
     },
     {
      "year": 2023,
      "sourceId": "B2023",
      "income": "8,249.99",
+     "total": "8,402.77",
      "basic": "8,295.16",
      "project": "107.62",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387339272342.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html",
-     "total": "8,402.77",
-     "fiscalExpend": "",
+     "fiscalExpend": "8,101.67",
+     "fiscalBasic": "7,994.06",
+     "fiscalProject": "107.62",
+     "personnel": "7,383.25",
+     "public": "610.80",
+     "carry": "152.78",
+     "function": {
+      "edu": "5,204.06",
+      "social": "1,478.35",
+      "health": "632.94",
+      "housing": "1,087.42"
+     },
+     "incomeSource": {
+      "fiscalIncome": "8,101.67",
+      "specialAccount": "148.32"
+     },
+     "procurement": {},
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 22,
+      "projects": null
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/P020230405387339272342.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2023nys/qzf2023ys/202302/t20230214_2976417.html"
     },
     {
      "year": 2024,
      "sourceId": "B2024",
      "income": "8,791.41",
+     "total": "8,902.39",
      "basic": "8,580.91",
      "project": "321.48",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535344415020.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html",
-     "total": "8,902.39",
-     "fiscalExpend": "",
+     "fiscalExpend": "8,642.29",
+     "fiscalBasic": "8,320.81",
+     "fiscalProject": "321.48",
+     "personnel": "7,705.09",
+     "public": "615.72",
+     "carry": "110.98",
+     "function": {
+      "edu": "5,715.81",
+      "social": "1,456.33",
+      "health": "639.55",
+      "housing": "1,090.69"
+     },
+     "incomeSource": {
+      "fiscalIncome": "8,642.29",
+      "specialAccount": "149.12"
+     },
+     "procurement": {
+      "procTotal": "49.68",
+      "procServices": "49.68"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2024年编外用工经费",
+       "page": 17,
+       "raw": "11010124T000002487383-2024年编外用工经费-064",
+       "amount": "27.360000",
+       "costCap": "161871.39",
+       "costCapUnit": "元",
+       "days": "12",
+       "people": "192",
+       "satisfaction": "98"
+      },
+      {
+       "name": "2024年后勤保障经费",
+       "page": 17,
+       "raw": "11010124T000002487573-2024年后勤保障经费-064",
+       "amount": "52.447500",
+       "satisfaction": "95",
+       "days": "185",
+       "people": "189",
+       "costCap": "2",
+       "costCapUnit": "万元"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 5,
       "total": 5,
       "basic": 7,
       "project": 7,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 11,
+      "personnel": 11,
+      "procure": 9,
+      "three": 15,
+      "assets": 23,
+      "projects": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/P020240219535344415020.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2024nys/qzf2024ys/202402/t20240219_3565296.html"
     },
     {
      "year": 2025,
      "sourceId": "B2025",
      "income": "8,797.69",
+     "total": "8,945.19",
      "basic": "8,629.58",
      "project": "315.61",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494554542.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html",
-     "total": "8,945.19",
-     "fiscalExpend": "",
+     "fiscalExpend": "8,720.79",
+     "fiscalBasic": "8,430.18",
+     "fiscalProject": "290.61",
+     "personnel": "7,808.77",
+     "public": "621.41",
+     "carry": "147.50",
+     "function": {
+      "edu": "5,711.25",
+      "social": "1,479.22",
+      "health": "647.74",
+      "housing": "1,106.99"
+     },
+     "incomeSource": {
+      "fiscalIncome": "8,643.29",
+      "specialAccount": "154.40"
+     },
+     "procurement": {
+      "procTotal": "55.56",
+      "procServices": "55.56"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "元",
+     "projects": [
+      {
+       "name": "2025年后勤保障经费",
+       "page": 16,
+       "raw": "11010125T000003299267-2025年后勤保障经费-064",
+       "amount": "52.725000",
+       "satisfaction": "98",
+       "people": "190",
+       "days": "185"
+      },
+      {
+       "name": "2025年编外用工经费",
+       "page": 16,
+       "raw": "11010125T000003299450-2025年编外用工经费-064",
+       "amount": "43.185500",
+       "days": "12",
+       "costCap": "130000",
+       "costCapUnit": "元",
+       "satisfaction": "100",
+       "people": "190"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 10,
+      "personnel": 10,
+      "procure": 8,
+      "three": 14,
+      "assets": 21,
+      "projects": 16
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/P020250218525494554542.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2025nys/qzf2025ys/202502/t20250218_4013919.html"
     },
     {
      "year": 2026,
      "sourceId": "B2026",
      "income": "9,068.91",
+     "total": "9,113.91",
      "basic": "9,086.71",
      "project": "27.20",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383927215.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
-     "total": "9,113.91",
-     "fiscalExpend": "",
+     "fiscalExpend": "8,907.13",
+     "fiscalBasic": "8,879.93",
+     "fiscalProject": "27.20",
+     "personnel": "8,218.39",
+     "public": "661.55",
+     "carry": "45.00",
+     "function": {
+      "edu": "5,743.13",
+      "social": "1,500.72",
+      "health": "619.14",
+      "housing": "1,250.91"
+     },
+     "incomeSource": {
+      "fiscalIncome": "8,907.13",
+      "specialAccount": "157.28",
+      "otherIncome": "4.50"
+     },
+     "procurement": {
+      "procTotal": "55.56",
+      "procServices": "55.56"
+     },
+     "threePublic": "5.40",
+     "threePublicUnit": "万元",
+     "projects": [
+      {
+       "name": "2026年后勤保障经费",
+       "page": 15,
+       "raw": "11010126T000003702006-2026年后勤保障经费-064",
+       "amount": "27.195000",
+       "people": "196",
+       "dailyRate": "15",
+       "costCap": "543900",
+       "costCapUnit": "元/年",
+       "satisfaction": "98"
+      }
+     ],
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "200万元以上"
+     },
      "refs": {
       "income": 4,
       "total": 4,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 0
-     }
+      "fiscalExpend": 9,
+      "personnel": 9,
+      "procure": 7,
+      "three": 13,
+      "assets": 18,
+      "projects": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531383927215.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html"
     }
    ],
    "finals": [
@@ -1632,91 +5114,463 @@
      "year": 2021,
      "sourceId": "D2021",
      "income": "10,454.26",
+     "expend": "11,161.28",
      "basic": "9,257.63",
      "project": "1,903.65",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427813539.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html",
-     "expend": "11,161.28",
      "fiscalExpend": "10,997.55",
+     "fiscalIncome": "10,313.06",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "7,587.10",
+     "public": "1,506.80",
+     "incomeBudget": "7,094.53",
+     "expendBudget": "7,094.53",
+     "grandTotal": "11,563.32",
+     "beginCarry": "402.03",
+     "endCarry": "402.03",
+     "function": {
+      "edu": "10,332.63",
+      "social": "828.65"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,313.06",
+      "upperSubsidy": "141.20",
+      "businessIncome": "10,332.64",
+      "otherIncome": "828.65"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "小学教育": {
+       "total": "0.14",
+       "basic": "0.14",
+       "project": null
+      },
+      "初中教育": {
+       "total": "695.93",
+       "basic": "128.99",
+       "project": "566.94"
+      },
+      "高中教育": {
+       "total": "8,006.13",
+       "basic": "7,788.31",
+       "project": "217.82"
+      },
+      "其他普通教育支出": {
+       "total": "1,510.81",
+       "basic": "511.69",
+       "project": "999.13"
+      },
+      "其他教育费附加安排的支出": {
+       "total": "119.62",
+       "basic": "119.62",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "65.35",
+      "procGoods": "65.35"
+     },
+     "threePublic": "0.84",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "8165.81"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "29",
+      "perfAmount": "1645.01"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 25,
+      "performance": 27,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 25
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/P020230405406427813539.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2021njs/qzf2021js/202208/t20220801_2977010.html"
     },
     {
      "year": 2022,
      "sourceId": "D2022",
      "income": "10,672.25",
+     "expend": "11,088.46",
      "basic": "9,486.27",
      "project": "1,602.19",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194278204.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html",
-     "expend": "11,088.46",
      "fiscalExpend": "10,879.29",
+     "fiscalIncome": "10,527.21",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "8,192.01",
+     "public": "1,085.09",
+     "incomeBudget": "7,614.95",
+     "expendBudget": "7,614.95",
+     "grandTotal": "11,668.49",
+     "beginCarry": "580.03",
+     "endCarry": "580.03",
+     "function": {
+      "edu": "7,971.18",
+      "social": "1,491.70",
+      "health": "583.15",
+      "housing": "1,042.44"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,527.21",
+      "upperSubsidy": "145.04",
+      "businessIncome": "145.04",
+      "otherIncome": "1,491.70"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "小学教育": {
+       "total": "35.44",
+       "basic": "35.44",
+       "project": null
+      },
+      "初中教育": {
+       "total": "17.86",
+       "basic": "17.86",
+       "project": null
+      },
+      "高中教育": {
+       "total": "5,971.34",
+       "basic": "5,917.14",
+       "project": "54.20"
+      },
+      "其他普通教育支出": {
+       "total": "1,553.35",
+       "basic": "398.55",
+       "project": "1,154.80"
+      },
+      "其他教育费附加安排的支出": {
+       "total": "393.19",
+       "basic": "393.19",
+       "project": null
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "345.45",
+      "procGoods": "336.92",
+      "procServices": "8.53"
+     },
+     "threePublic": "0.36",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "8732.08"
+     },
+     "profile": {
+      "students": "927",
+      "staff": "188",
+      "staffBasis": "实有在职",
+      "retired": "349",
+      "sites": "1"
+     },
+     "performance": {
+      "perfProjects": "36",
+      "perfAmount": "1602.19"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 8,
       "expend": 9,
       "basic": 9,
       "project": 9,
-      "fiscalExpend": 11
-     }
+      "fiscalExpend": 11,
+      "personnel": 12,
+      "three": 15,
+      "procure": 17,
+      "profile": 5,
+      "assets": 26,
+      "performance": 29,
+      "education": null,
+      "threeNote": 3,
+      "procureNote": 17
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/P020230719376194278204.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2022njs/qzf2022js/202307/t20230718_3164519.html"
     },
     {
      "year": 2023,
      "sourceId": "D2023",
      "income": "10,430.18",
+     "expend": "10484.44",
      "basic": "9473.41",
      "project": "1011.03",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893934197.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html",
-     "expend": "10484.44",
      "fiscalExpend": "10283.77",
+     "fiscalIncome": "10,281.38",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "8207.07",
+     "public": "1067.67",
+     "incomeBudget": "8402.77",
+     "expendBudget": "8402.77",
+     "grandTotal": "11029.73",
+     "beginCarry": "599.56",
+     "endCarry": "545.29",
+     "function": {
+      "edu": "7046.31",
+      "social": "1705.53",
+      "health": "605.51",
+      "housing": "1127.09"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,281.38",
+      "upperSubsidy": "2.00",
+      "businessIncome": "146.80",
+      "otherIncome": "1705.53"
+     },
+     "otherExpend": null,
+     "byStage": {
+      "高中教育": {
+       "total": "5890.74",
+       "basic": "5785.51",
+       "project": "105.23"
+      },
+      "其他普通教育支出": {
+       "total": "1155.57",
+       "basic": "249.77",
+       "project": "905.80"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "98.19",
+      "procGoods": "4.11",
+      "procServices": "94.08",
+      "procSme": "94.28"
+     },
+     "threePublic": "0.75",
+     "threePublicBudget": "5.40",
+     "assets": {
+      "fixedAssets": "8842.94"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "36",
+      "perfAmount": "1011.03"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 25,
+      "performance": 28,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/P020240802385893934197.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2023njs/qzf2023js/202408/t20240802_3765531.html"
     },
     {
      "year": 2024,
      "sourceId": "D2024",
      "income": "10885.142786",
+     "expend": "10584.655688",
      "basic": "9506.027821",
      "project": "1078.627867",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910840465.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html",
-     "expend": "10584.655688",
      "fiscalExpend": "10363.973823",
+     "fiscalIncome": "10363.973823",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "8250.862701",
+     "public": "1034.483255",
+     "incomeBudget": "8902.388837",
+     "expendBudget": "8902.388837",
+     "grandTotal": "11001.249729",
+     "beginCarry": "0.000000",
+     "endCarry": "416.594041",
+     "function": {
+      "edu": "7271.230950",
+      "social": "1554.496386",
+      "health": "608.853952",
+      "housing": "1150.074400"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10363.973823",
+      "upperSubsidy": "346.721296",
+      "businessIncome": "150.720000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "23.727667"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "高中教育": {
+       "total": "7041.254040",
+       "basic": "6192.603083",
+       "project": "848.650957"
+      },
+      "其他普通教育支出": {
+       "total": "229.976910",
+       "basic": "0.000000",
+       "project": "229.976910"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "711.398680",
+      "procGoods": "12.752600",
+      "procWorks": "595.000027",
+      "procServices": "103.646053",
+      "procSme": "710.670127",
+      "procMicro": "188.359659"
+     },
+     "threePublic": "6.284583",
+     "threePublicBudget": "5.400000",
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "37",
+      "perfAmount": "1078.63"
+     },
+     "education": {},
+     "threeNote": {},
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 9
-     }
+      "fiscalExpend": 9,
+      "personnel": 10,
+      "three": 14,
+      "procure": 15,
+      "profile": 18,
+      "assets": 25,
+      "performance": 27,
+      "education": null,
+      "threeNote": 14,
+      "procureNote": 15
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/P020250724571910840465.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2024njs/qzf2024js/202507/t20250723_4156158.html"
     },
     {
      "year": 2025,
      "sourceId": "D2025",
      "income": "10,656.664026",
+     "expend": "11,018.321587",
      "basic": "9,756.950183",
      "project": "1,261.371404",
-     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805534737.pdf",
-     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html",
-     "expend": "11,018.321587",
      "fiscalExpend": "10,467.756934",
+     "fiscalIncome": "10,467.756934",
+     "fiscalBasic": null,
+     "fiscalProject": null,
+     "personnel": "8,645.748807",
+     "public": "922.214454",
+     "incomeBudget": "10,656.664026",
+     "expendBudget": null,
+     "grandTotal": "11,073.258067",
+     "beginCarry": "0.000000",
+     "endCarry": "54.936480",
+     "function": {
+      "edu": "7,529.256652",
+      "social": "1,735.167294",
+      "health": "588.571441",
+      "housing": "1,165.326200"
+     },
+     "incomeSource": {
+      "fiscalIncome": "10,467.756934",
+      "upperSubsidy": "0.000000",
+      "businessIncome": "154.480000",
+      "operatingIncome": "0.000000",
+      "otherIncome": "34.427092"
+     },
+     "otherExpend": "0.000000",
+     "byStage": {
+      "高中教育": {
+       "total": "7,106.133556",
+       "basic": "6,267.885248",
+       "project": "838.248308"
+      },
+      "其他普通教育支出": {
+       "total": "423.123096",
+       "basic": "0.000000",
+       "project": "423.123096"
+      }
+     },
+     "fiscalByFunction": {},
+     "procurement": {
+      "procTotal": "899.748879",
+      "procGoods": "28.645000",
+      "procWorks": "770.404879",
+      "procServices": "100.699000",
+      "procSme": "435.261000",
+      "procMicro": "342.813000"
+     },
+     "threePublic": "0.898731",
+     "threePublicBudget": "5.400000",
+     "assets": {
+      "vehicles": "2",
+      "bigEquipment": "0",
+      "bigEquipmentBasis": "100万元（含）以上"
+     },
+     "profile": {},
+     "performance": {
+      "perfProjects": "33",
+      "perfAmount": "899.79"
+     },
+     "education": {
+      "eduBudget": "5486.85",
+      "eduActual": "6978.69",
+      "eduCompletion": "127.19",
+      "eduReason": "部分公用经费支出年初未申请财政拨款预算，年中相应调剂安排财政拨款预算。"
+     },
+     "threeNote": {
+      "threeReason": "：认真贯彻落实中央“八项规定”精神和厉行节约要求，从严控制“三公”经费开支，全年实际支出比预算有所节约。",
+      "threeVehicles": "2",
+      "abroadGroups": "0",
+      "abroadPersons": "0",
+      "receptionBatches": "0"
+     },
+     "procureNote": {},
      "refs": {
       "income": 5,
       "expend": 6,
       "basic": 6,
       "project": 6,
-      "fiscalExpend": 8
-     }
+      "fiscalExpend": 8,
+      "personnel": 9,
+      "three": 13,
+      "procure": 14,
+      "profile": 16,
+      "assets": 22,
+      "performance": 25,
+      "education": 19,
+      "threeNote": 21,
+      "procureNote": 21
+     },
+     "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/P020260720546805534737.pdf",
+     "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmjsgkzl/2025njs/qzf2025js/202607/t20260720_4771911.html"
     }
    ],
    "documents": [
@@ -2493,6 +6347,142 @@
    "pdfUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/P020260212531396787048.pdf",
    "publicationUrl": "https://www.bjdch.gov.cn/ztzl/bmyjsgkzl/bmysgkzl/2026nys/qzf2026ys/202602/t20260212_4511006.html",
    "pageCount": 21
+  }
+ ],
+ "notes": [
+  {
+   "id": "Q01",
+   "kind": "公开文本不一致",
+   "title": "2022 财政基本支出：专表与说明冲突",
+   "side_a": "D2022 p11：总支出 12561.13、基本 11861.17、项目 699.96；p12：人员 10871.46、公用 989.70",
+   "side_b": "D2022 p21—22 文字：基本 12561.13、人员 10876.04、公用 1685.09",
+   "assessment": "采用专表基本 11861.17；文字里的「基本」恰好等于总支出。p12 分项加总 11861.16，比总表少 0.01，是万元舍入级尾差；文字差 699.96 不是尾差。",
+   "needed": "原始决算电子表、勘误说明；不能用文字金额替代基本支出专表。",
+   "refs": [
+    {
+     "sourceId": "D2022",
+     "page": 11
+    },
+    {
+     "sourceId": "D2022",
+     "page": 12
+    },
+    {
+     "sourceId": "D2022",
+     "page": 21
+    },
+    {
+     "sourceId": "D2022",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "id": "Q02",
+   "kind": "公开文本不一致",
+   "title": "2023 三公预算出现三套数",
+   "side_a": "B2023 p14 年初预算 5.40 万元；p21 文字 54000 元",
+   "side_b": "D2023 p14「2023 年预算」0.70 万元；p24 文字年初 2.70、车辆年初 5.40；决算均 0.70",
+   "assessment": "预算序列采用独立年初预算文件 5.40，决算支出 0.70。冲突照录；调整预算文件没拿到，不能把 0.70 称为已批准的调整预算。",
+   "needed": "预算变更批准文件及决算专表勘误。",
+   "refs": [
+    {
+     "sourceId": "B2023",
+     "page": 14
+    },
+    {
+     "sourceId": "B2023",
+     "page": 21
+    },
+    {
+     "sourceId": "D2023",
+     "page": 14
+    },
+    {
+     "sourceId": "D2023",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "id": "Q03",
+   "kind": "公开文本不一致",
+   "title": "2023 采购表有数，表注却称无数据",
+   "side_a": "D2023 p15：采购合计 202.57、货物 55.14、服务 147.43",
+   "side_b": "同页注：「本单位未安排政府采购支出，故本表无数据」；p25 说明采购 202.57",
+   "assessment": "表注与表格及正文不一致，采用有数的表格（正文可交叉支持），不能据错误表注记为 0。",
+   "needed": "原表说明或勘误；这不构成资金流失结论。",
+   "refs": [
+    {
+     "sourceId": "D2023",
+     "page": 15
+    },
+    {
+     "sourceId": "D2023",
+     "page": 25
+    }
+   ]
+  },
+  {
+   "id": "Q04",
+   "kind": "公开文本不一致",
+   "title": "2024 三公文字混用预算和上年决算",
+   "side_a": "D2024 p14：预算 5.400000、决算 1.265810；D2023 决算 0.70",
+   "side_b": "D2024 p25 开头「其中…5.4」；车辆段称 2023 决算 5.4，但同页另两处写 2023 为 0.7",
+   "assessment": "实际数取专表 1.265810，2023 年同比基数取 0.70。不能把 5.4 当成额外支出。",
+   "needed": "勘误说明。",
+   "refs": [
+    {
+     "sourceId": "D2024",
+     "page": 14
+    },
+    {
+     "sourceId": "D2024",
+     "page": 25
+    },
+    {
+     "sourceId": "D2023",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "id": "Q05",
+   "kind": "公开文本不一致",
+   "title": "2025 三公说明的「其中 5.40」",
+   "side_a": "D2025 p13：预算 5.400000、实际 1.419872",
+   "side_b": "D2025 p22：决算 1.42，其中一般公共预算三公 5.40；后文又明确年初预算 5.40",
+   "assessment": "表格与后续说明都支持 1.419872 是实际支出，前一句存在文字口径冲突。",
+   "needed": "文字勘误；不能把 1.42 与 5.40 相加。",
+   "refs": [
+    {
+     "sourceId": "D2025",
+     "page": 13
+    },
+    {
+     "sourceId": "D2025",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "id": "Q06",
+   "kind": "预算依据待澄清",
+   "title": "2026 后勤项目金额与人数标准的关系",
+   "side_a": "B2026 p15：15 元 × 185 天 × 261 人；人数指标为「不超过 261 人」",
+   "side_b": "同页项目／财政资金 36.21375 万元；满 261 人算式为 72.4275 万元；成本上限 362137.49 元",
+   "assessment": "满员算式是表额的两倍。因为人数写的是上限，可能存在分担或分段，不能认定必然少列或造假。财政资金列已逐字核对，无资金来源冲突。成本 1 分差单列为微小精度差。",
+   "needed": "计费人数、财政分担比例、覆盖学期和预算测算表。",
+   "refs": [
+    {
+     "sourceId": "B2026",
+     "page": 15
+    },
+    {
+     "sourceId": "B2026",
+     "page": 9
+    }
+   ]
   }
  ]
 }

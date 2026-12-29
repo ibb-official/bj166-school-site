@@ -1318,9 +1318,16 @@ a.archive-year:not([aria-current="page"]):hover,
   .headline { height: auto; }
 }
 
+/* ---------- 12b. 平板：导航按五列均衡换行 ---------- */
+@media (min-width: 641px) and (max-width: 820px) {
+  :root { --nav-h: 108px; }
+  .nav ul { flex-wrap: wrap; }
+  .nav li { flex: 0 0 20%; }
+}
+
 /* ---------- 13. 手机：640px 以下 ---------- */
 @media (max-width: 640px) {
-  :root { --nav-h: 92px; --cap-h: 82px; }
+  :root { --nav-h: 138px; --cap-h: 82px; }
 
   /* 字号与行高：正文 15.5px，长文更好读 */
   body { font-size: 15.5px; line-height: 1.75; }

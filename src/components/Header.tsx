@@ -17,6 +17,7 @@ export default function Header() {
     { name: '新闻中心', path: '/news' },
     { name: '教育方针', path: '/policy' },
     { name: '信息公示', path: '/disclosure' },
+    { name: '财政数据', path: '/finance' },
     { name: '校园文化', path: '/culture' },
     { name: '关于本站', path: '/contact' },
     { name: '资料来源', path: '/sources' }

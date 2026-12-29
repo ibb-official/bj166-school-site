@@ -158,7 +158,7 @@ export default function FinancePage() {
             </div>
           </article>
         </div>
-        <p className={styles.kpiFootnote}>注：带“较上期”“占比”的数值由公开原表计算，属派生指标，不是官方评价；暖金色仅用于突出 166 中学，不表示优劣。</p>
+        <p className={styles.kpiFootnote}>注：带“较上期”“占比”的数值由公开原表计算，属派生指标，不是官方评价；较深的蓝色仅用于在图表中突出 166 中学，不表示优劣。</p>
 
         <nav className={styles.quickNav} aria-label="本页浏览">
           <a href="#focus"><span>01</span>166 财报速读</a>
